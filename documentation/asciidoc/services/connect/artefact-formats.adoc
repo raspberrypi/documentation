@@ -1,0 +1,95 @@
+[[artefact-formats]]
+=== Artefact checksums
+
+Connect sends each artefact to the device along with a SHA-256 checksum. The device only installs the artefact if it matches the checksum, so it never installs an artefact that was corrupted or tampered with on the way.
+
+In most cases, you don't need to do anything with checksums:
+
+* When you upload an artefact, Connect reads its checksums from the file for you.
+* The latest versions of `otamaker` and `rpi-image-gen` build artefacts that every device can install.
+
+You only need to copy checksums down if you xref:../services/connect-for-organisations.adoc#host-the-update-artefact[host an artefact yourself] in an organisation.
+
+[[artefact-checksums]]
+==== Manifest and whole-artefact checksums
+
+An artefact built with the latest tools has two checksums:
+
+* The **manifest checksum** covers the artefact's _manifest_, a small file inside the artefact that lists the checksum of everything else in it. Devices running `rpi-connect-ota` 2.0.0 or later use it to check each part of the artefact before they install it.
+* The **whole-artefact checksum** covers the entire `.tar.zst` file. Devices running an older version of `rpi-connect-ota` use it, and can only check it after they've downloaded the whole artefact.
+
+[[older-rpi-connect-ota]]
+==== Devices running older versions of `rpi-connect-ota`
+
+Remote update changed in version 2.0.0 of `rpi-connect-ota`. You only need this section if some of your devices still run an older version, or if your organisation's artefact library contains artefacts built with older tools.
+
+To check the version on a device, run the following command:
+
+[source,console]
+----
+$ dpkg-query --show rpi-connect-ota
+----
+
+Updating `rpi-connect-ota` might also update Connect, which ends any Connect remote shell session and stops the update. If you're connected to the device through a Connect remote shell, run the update as a background system task, which continues after the session ends:
+
+. Update the package list, then start the update as a background task:
++
+[source,console]
+----
+$ sudo apt update
+$ sudo systemd-run --collect --unit=rpi-connect-ota-upgrade apt-get -y install rpi-connect-ota
+----
++
+If the update includes Connect, your session ends when Connect restarts.
+. Start a new remote shell session, then check the result of the update:
++
+[source,console]
+----
+$ journalctl -u rpi-connect-ota-upgrade
+----
+
+For more information, see <<update-over-remote-shell,Update over a remote shell>>.
+
+Otherwise, to update it from the desktop or a local terminal, run the following commands:
+
+[source,console]
+----
+$ sudo apt update
+$ sudo apt install rpi-connect-ota
+----
+
+Artefacts come in three formats, depending on which checksums they have:
+
+.Artefact formats
+[cols="1,2,2,2",options="header"]
+|===
+| | Transitional | Manifest-only | Legacy
+
+| Checksums
+| Manifest and whole-artefact.
+| Manifest only.
+| Whole-artefact only.
+
+| Devices that can install it
+| All devices.
+| Devices running `rpi-connect-ota` 2.0.0 or later.
+| Devices that haven't installed a manifest artefact. See <<legacy-artefacts,Legacy artefacts>>.
+
+| How to build it
+| The latest `otamaker` and `rpi-image-gen` build these by default.
+| `otamaker -m`, or `rpi-image-gen` with `bfmt: manifest` in the `connectota` section of its configuration file.
+| Older versions of `otamaker` and `rpi-image-gen`. Connect no longer accepts new legacy artefacts.
+|===
+
+While any of your devices run a version older than 2.0.0, build transitional artefacts. When they all run 2.0.0 or later, you can build manifest-only artefacts instead. If you deploy a manifest-only artefact to an older device, Connect marks the deployment **Invalidated**, with the reason `Device does not support manifest-only artefacts`.
+
+The default for `otamaker` is changing to manifest-only artefacts. If your build scripts depend on the format, pass `-t` (transitional) or `-m` (manifest-only) explicitly. `rpi-image-gen` passes the format to `otamaker` itself, so its default doesn't change.
+
+[[legacy-artefacts]]
+===== Legacy artefacts
+
+To update a legacy artefact, rebuild it with the latest version of `otamaker` or `rpi-image-gen`. Legacy artefacts already in an organisation's xref:../services/connect-for-organisations.adoc#artefact-library[artefact library] stay there, and you can still deploy them, but Connect warns you when you do.
+
+After a device running `rpi-connect-ota` 2.0.0 or later has installed a manifest artefact, it refuses legacy artefacts. This stops anyone rolling the device back to an older release that it can't check in advance. Deploying a legacy artefact to the device then fails with an error that ends `Not a manifest artefact`.
+
+To go back to a release that only has a legacy artefact, see https://github.com/raspberrypi/utils/tree/master/otamaker#security-versions[Security versions] in the `otamaker` documentation.

@@ -160,7 +160,22 @@ a|`Update requires an A/B image`
 a|You deployed an A/B boot update to a device that doesn't have an A/B boot layout. <<ab-prepare-device,Prepare the device for A/B boot>> first, or use a <<remoteupdate-otamaker,script artefact>> instead.
 
 a|`Download failed: Hash mismatch`
-a|The file's contents don't match its SHA-256 checksum. For a self-hosted artefact, check that the checksum you entered matches the file, for example with `sha256sum`. For an uploaded artefact, upload it again.
+a|The file's contents don't match its checksums. For a self-hosted artefact, check that the checksums you entered are the ones `otamaker` printed, or that `rpi-image-gen` wrote, for this build of the artefact. For an uploaded artefact, upload it again.
+
+a|An error that ends `Manifest hash mismatch`
+a|The artefact's manifest doesn't match its manifest checksum. For a self-hosted artefact, check that you entered the manifest checksum that `otamaker` printed, or the contents of the `.manifest.sha256sum` file, and that you didn't rebuild the artefact afterwards with different contents. For an uploaded artefact, upload it again.
+
+a|An error that ends `Not a manifest artefact`
+a|You deployed a <<legacy-artefacts,legacy artefact>> to a device that no longer accepts them, because it has installed a manifest artefact. Rebuild the artefact with the latest version of `otamaker` or `rpi-image-gen`, add it to Connect again, then deploy the new artefact.
+
+a|An error that ends `Manifest hash required`
+a|The device <<legacy-artefacts,no longer accepts artefacts that it can't check in advance>>, and received a manifest artefact without its manifest checksum. This can happen with an artefact that was added to an organisation's library with only its whole-artefact checksum. Add the artefact to the library again with its manifest checksum, then deploy the new artefact.
+
+a|Connect refuses an uploaded file, saying `This is a legacy artefact, which Connect no longer accepts`.
+a|The file is a <<legacy-artefacts,legacy artefact>>, built with an older version of `otamaker` or `rpi-image-gen`. Rebuild it with the latest version, then upload it again.
+
+a|The deployment shows as **Invalidated**, with the reason `Device does not support manifest-only artefacts`.
+a|You deployed a <<older-rpi-connect-ota,manifest-only artefact>> to a device running a version of `rpi-connect-ota` older than 2.0.0. <<older-rpi-connect-ota,Update `rpi-connect-ota`>> on the device, then deploy the artefact again. Alternatively, deploy a transitional artefact.
 
 a|The deployment shows as **Invalidated**, with the reason `File expired`.
 a|Connect keeps an uploaded artefact for two hours, then deletes it, and the device didn't download the file before then. The deployment is marked **Invalidated** when the device next asks to start it; until then, it shows as **Queued**. Check that the device is online, then upload and deploy the artefact again.

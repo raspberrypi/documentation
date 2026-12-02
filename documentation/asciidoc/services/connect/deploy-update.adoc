@@ -22,16 +22,20 @@ In **Step 1: Upload an artefact**, upload the artefact you built:
 . Drag the artefact onto the **File** area, or select **browse** to choose it. The file must be a Zstandard-compressed tar archive (a `.tar.zst` file) of 2 GB or less.
 . Wait for both **Checksum** and **Upload** to show **Complete**.
 +
+Connect reads the artefact's <<artefact-formats,checksums>> from the file as it uploads it. If the file was built with an older version of `otamaker` or `rpi-image-gen`, Connect refuses it. Rebuild it with the latest version, then upload it again.
++
 To choose a different file, select **Remove**. To stop a file that's still uploading, select **Cancel**.
 . Select **Next**.
 
 .Step 1 of the New deployment form, showing the Name field and the uploaded artefact.
 image::images/new-deployment-personal-step-1.png[alt="Step 1 of the New deployment form in Raspberry Pi Connect, showing the Name field filled in and an uploaded artefact file with its checksum and upload both complete.",width="100%"]
 
-In **Step 2: Review and deploy**, check the name, file, and SHA-256 checksum, then select **Deploy**. If you spot a mistake, select **Back** to correct it. This step also shows when the uploaded file expires. If the device already has a queued deployment, this step warns you that deploying cancels it.
+In **Step 2: Review and deploy**, check the artefact's details, then select **Deploy**. If you spot a mistake, select **Back** to correct it. This step also shows when the uploaded file expires. If the device already has a queued deployment, this step warns you that deploying cancels it.
+
+Step 2 also shows the artefact's **Format**. If it's **Manifest-only**, this step warns you that the device needs `rpi-connect-ota` 2.0.0 or later. For more information, see <<older-rpi-connect-ota,Devices running older versions of `rpi-connect-ota`>>.
 
 .Step 2 of the New deployment form, showing the artefact's details for confirmation.
-image::images/new-deployment-personal-step-2.png[alt="Step 2 of the New deployment form in Raspberry Pi Connect, showing the name, file, and checksum of the artefact to be deployed, with a Deploy button.",width="100%"]
+image::images/new-deployment-personal-step-2.png[alt="Step 2 of the New deployment form in Raspberry Pi Connect, showing the name, file, expiry time, format, manifest checksum, and whole-artefact checksum of the artefact to be deployed, with a Deploy button.",width="100%"]
 
 The recipient device doesn't have to be online when you deploy.
 

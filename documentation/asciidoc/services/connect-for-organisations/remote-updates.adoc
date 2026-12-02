@@ -33,27 +33,30 @@ For example, the URI `http://192.168.0.1:8080/path/to/app.update.tar.zst` contai
 * The port: `8080`
 * The path: `/path/to/app.update.tar.zst`
 
-You also need the artefact's SHA-256 checksum. Connect passes it to the device, which uses it to check that the artefact wasn't corrupted or tampered with in transit. `otamaker` prints the checksum when it builds a script artefact; for other artefacts, calculate it with `sha256sum`.
+You also need the artefact's checksums, which the device uses to check the artefact. For more information, see xref:../services/connect.adoc#artefact-checksums[Manifest and whole-artefact checksums].
 
-Copy down the URI and the checksum. You need both when you deploy the artefact.
+`otamaker` prints the checksums when it builds the artefact, and `rpi-image-gen` writes them to files next to the artefact. Copy down the URI and the checksums. You need them when you deploy the artefact.
 
 [[example-serve-an-artefact-from-a-raspberry-pi]]
 ==== Example: serve an artefact from a Raspberry Pi
 
-This example serves an update artefact from a Raspberry Pi on the same network as the recipient device.
+This example serves an A/B update artefact built with `rpi-image-gen` from a Raspberry Pi on the same network as the recipient device.
 
 . On the host Raspberry Pi, start an HTTP server, replacing the directory with the one that contains your artefact:
 +
 [source,console]
 ----
-$ python -m http.server 8080 --directory ./work/image-myapp
+$ python -m http.server 8080 --directory ./work/deploy-1.0.0
 ----
-. Calculate the artefact's SHA-256 checksum, then copy it down:
+. Display the artefact's manifest checksum and whole-artefact checksum, which `rpi-image-gen` writes to files next to the artefact, then copy them down:
 +
 [source,console]
 ----
-$ sha256sum ./work/image-myapp/myapp-update.tar.zst
+$ cat ./work/deploy-1.0.0/ota-myapp-1.0.0.tar.zst.manifest.sha256sum
+$ cat ./work/deploy-1.0.0/ota-myapp-1.0.0.tar.zst.sha256sum
 ----
++
+For an artefact you built with `otamaker`, use the checksums that `otamaker` printed instead.
 . Find the host's IP address on the local network, then copy it down to use in the artefact's URI:
 +
 [source,console]
@@ -69,10 +72,18 @@ The **Remote update** tab lists your organisation's artefact library. Connect ad
 To add an artefact to the library before you deploy it, go to the **Remote update** tab, select **New**, then do one of the following:
 
 * **Upload an artefact.** Enter a name and choose the file, as described in xref:../services/connect.adoc#upload-the-artefact[Upload an artefact], then select **Upload artefact**.
-* **Host your own artefact.** Enter a name, the URI, and the SHA-256 checksum, then select **Save artefact**.
+* **Host your own artefact.** Enter the details in the following list, then select **Save artefact**.
 
-.The Host your own artefact screen, showing the required fields: Name, URI, and SHA-256 checksum.
-image::images/create-deployment-artefact.png[alt="The Host your own artefact screen, showing the Name, URI, and SHA-256 checksum fields.",width="100%"]
+[[host-your-own-artefact-fields]]
+When you host your own artefact, enter the following:
+
+. A **Name** for the artefact. Names don't have to be unique.
+. The artefact's **URI**.
+. The artefact's manifest checksum, in **Manifest SHA-256 checksum**.
+. If any of your devices run a version of `rpi-connect-ota` older than 2.0.0, select **Allow deployment to older devices**, then enter the artefact's whole-artefact checksum in **SHA-256 checksum**. For a manifest-only artefact, leave **Allow deployment to older devices** cleared.
+
+.The New deployment artefact screen, showing the Name, URI, and Manifest SHA-256 checksum fields, and the SHA-256 checksum field for older devices.
+image::images/create-deployment-artefact.png[alt="The New deployment artefact screen in Connect, showing the Name, URI, and Manifest SHA-256 checksum fields, the Allow deployment to older devices checkbox selected, and the SHA-256 checksum field for the whole artefact.",width="100%"]
 
 For uploaded artefacts, the library shows when each one **Expires**, or when it **Expired**. Expired artefacts stay in the library so that you can see what was deployed, but you can't deploy them again. To deploy the same file again, upload it again.
 
@@ -89,9 +100,9 @@ NOTE: You can't delete an artefact after you've deployed it, or tried to deploy 
 image::images/devices-deploy-button.png[alt="The Connect Devices tab, showing a list of devices, one of which has a Deploy button next to it.",width="100%"]
 +
 . On the **New deployment** screen, choose one of the following, then select **Next**:
-** **Use an existing artefact.** Choose an artefact from the library. Each artefact shows its name, the first few characters of its checksum, its URI or file name and size, and, for uploaded artefacts, how long until it expires. Expired artefacts don't appear.
+** **Use an existing artefact.** Choose an artefact from the library. Each artefact shows its name, the first few characters of its checksum (its manifest checksum, if it has one), its URI or file name and size, and, for uploaded artefacts, how long until it expires. Expired artefacts don't appear.
 ** **Upload an artefact.** Enter a name and choose the file, as described in xref:../services/connect.adoc#upload-the-artefact[Upload an artefact].
-** **Host your own artefact.** Enter a name, the URI, and the SHA-256 checksum.
+** **Host your own artefact.** Enter the details listed in <<host-your-own-artefact-fields,Manage the artefact library>>.
 +
 .The New deployment screen, with options to use an existing artefact, upload an artefact, or host your own.
 image::images/new-deployment-view.png[alt="Step 1 of the New deployment screen in Connect, showing the options to use an existing artefact, upload an artefact, or host your own artefact.",width="100%"]
@@ -99,5 +110,7 @@ image::images/new-deployment-view.png[alt="Step 1 of the New deployment screen i
 . In **Step 2: Review and deploy**, check the artefact's details, then select **Deploy**.
 +
 For an uploaded artefact, this step also shows when the file expires. The deployment only succeeds if the recipient device comes online and downloads the file before then. If a queued deployment already exists for the device, this step warns you that deploying cancels it.
++
+This step also shows the artefact's **Format**, and warns you if the artefact is **Manifest-only** or **Legacy**, because some devices can't install it. For more information, see xref:../services/connect.adoc#older-rpi-connect-ota[Devices running older versions of `rpi-connect-ota`].
 
 To track the deployment, see xref:../services/connect.adoc#monitor-the-deployment[Monitor the deployment].
