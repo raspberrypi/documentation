@@ -175,4 +175,6 @@ $ ./rpi-image-gen build -S ./examples/ota/ -c ota.yaml
 
 `rpi-image-gen` generates a _deploy bundle_, which includes the update artefact (a `.tar.zst` file) and other assets. It writes the deploy bundle to the directory set by https://raspberrypi.github.io/rpi-image-gen/layer/deploy-base.html[`IGconf_deploy_dir`]. This deploy directory is the canonical location for production device assets. You upload the `.tar.zst` file from the deploy directory when you deploy the update.
 
+The deploy directory also holds the artefact's <<artefact-formats,checksums>>, in files ending `.sha256sum`. You only need them if you xref:../services/connect-for-organisations.adoc#host-the-update-artefact[host the artefact yourself] in an organisation. If you upload it, Connect reads them from the file.
+
 Next, <<update-remotely,deploy the artefact>>.

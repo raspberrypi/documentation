@@ -108,8 +108,16 @@ Pass the manifest to `otamaker`:
 $ otamaker aptupgrade.yaml
 ----
 
-`otamaker` creates a Zstandard-compressed update artefact (a `.tar.zst` file) that contains the manifest and the script, and outputs the artefact's SHA-256 checksum.
+`otamaker` creates a Zstandard-compressed update artefact, `aptupgrade.tar.zst`, that contains the manifest and the script. It finishes by printing the artefact's two SHA-256 checksums, for example:
 
-// TODO: Current otamaker builds a transitional artefact by default and prints two SHA-256 values, one labelled "(whole artefact)" and one for the manifest. Update this step when the new artefact format is final.
+----
+Artefact: aptupgrade.tar.zst
+SHA256:   d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6 (whole artefact)
+SHA256:   38110e9110bf3cd45fd68ba985d04b9ea4d5466521966e297ecd8c950c85153a (manifest)
+----
+
+You only need the checksums if you xref:../services/connect-for-organisations.adoc#host-the-update-artefact[host the artefact yourself] in an organisation. If you upload it, Connect reads them from the file. For more information, see <<artefact-formats,Artefact checksums>>.
+
+// TODO: The otamaker default will change from transitional (-t) to manifest-only (-m), which prints only the manifest checksum. Update this step when the default changes.
 
 Next, <<update-remotely,deploy the artefact>>.

@@ -1442,9 +1442,11 @@ Content-Type: application/json; charset=utf-8
         {
             "id": "ee92e7e6-2c2c-4e7d-9d80-2cce8a6c7e8a",
             "name": "kiosk-v1.0",
+            "target": "linux",
             "type": "uri",
             "uri": "https://example.com/kiosk-v1.0.tar.zst",
             "checksum": "d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6",
+            "manifest_checksum": "38110e9110bf3cd45fd68ba985d04b9ea4d5466521966e297ecd8c950c85153a",
             "expires_at": null,
             "created_at": "2026-02-25T16:09:52Z"
         }
@@ -1463,9 +1465,11 @@ Each artefact has the following fields:
 
 id:: A unique identifier for the artefact.
 name:: The artefact's name. Names don't have to be unique within the organisation.
+target:: The type of device the artefact is for: `+linux+` for a Raspberry Pi computer. You can only deploy an artefact to a device of the matching type.
 type:: How the artefact is provided: `+uri+` for an artefact you <<host-the-update-artefact,host yourself>>, or `+file+` for an artefact uploaded to Connect.
 uri:: The location from which devices download the artefact. For an uploaded artefact, this is a link to the uploaded file, or `+null+` once Connect has deleted the file.
-checksum:: The hex-encoded SHA-256 checksum of the artefact.
+checksum:: The hex-encoded SHA-256 checksum of the whole artefact, or `+null+` for a manifest-only artefact. For more information, see xref:../services/connect.adoc#artefact-checksums[Manifest and whole-artefact checksums].
+manifest_checksum:: The hex-encoded SHA-256 checksum of the manifest inside the artefact, or `+null+` for a legacy artefact or an artefact for a Raspberry Pi Pico series device.
 expires_at:: The date and time when an uploaded artefact expires and can no longer be deployed (in ISO 8601 format), or `+null+` for an artefact you host yourself.
 created_at:: The date and time when the artefact was created (in ISO 8601 format).
 
@@ -1534,9 +1538,11 @@ Content-Type: application/json; charset=utf-8
 {
     "id": "ee92e7e6-2c2c-4e7d-9d80-2cce8a6c7e8a",
     "name": "kiosk-v1.0",
+    "target": "linux",
     "type": "uri",
     "uri": "https://example.com/kiosk-v1.0.tar.zst",
     "checksum": "d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6",
+    "manifest_checksum": "38110e9110bf3cd45fd68ba985d04b9ea4d5466521966e297ecd8c950c85153a",
     "expires_at": null,
     "created_at": "2026-02-25T16:09:52Z"
 }
@@ -1566,8 +1572,14 @@ Replace these values in the code below:
 
 * `+rporg_accesstokenhere+`: your management API access token.
 * `+kiosk-v1.0+`: a name for the artefact. Names don't have to be unique within the organisation.
+* `+linux+`: the type of device the artefact is for: `+linux+` for a Raspberry Pi computer (optional, defaults to `+linux+`).
 * `+https://example.com/kiosk-v1.0.tar.zst+`: the URI from which devices download the artefact.
-* `+d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6+`: the hex-encoded SHA-256 checksum of the artefact.
+* `+d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6+`: the hex-encoded SHA-256 checksum of the whole artefact (optional for an artefact for a Raspberry Pi computer, required for an artefact for a Raspberry Pi Pico series device).
+* `+38110e9110bf3cd45fd68ba985d04b9ea4d5466521966e297ecd8c950c85153a+`: the hex-encoded SHA-256 checksum of the manifest inside the artefact (required for an artefact for a Raspberry Pi computer, not allowed for an artefact for a Raspberry Pi Pico series device).
+
+`otamaker` prints the artefact's checksums when it xref:../services/connect.adoc#script-artefact-step-3[builds an artefact]. For help choosing which to provide, see xref:../services/connect.adoc#artefact-checksums[Manifest and whole-artefact checksums].
+
+For an artefact for a Raspberry Pi computer, only include `+checksum+` if some of your devices run a version of `rpi-connect-ota` older than 2.0.0. Leave it out for a manifest-only artefact. Connect no longer accepts new legacy artefacts, which only have a whole-artefact checksum.
 
 [tabs]
 ======
@@ -1582,8 +1594,10 @@ Content-Type: application/json
 
 {
     "name": "kiosk-v1.0",
+    "target": "linux",
     "uri": "https://example.com/kiosk-v1.0.tar.zst",
-    "checksum": "d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6"
+    "checksum": "d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6",
+    "manifest_checksum": "38110e9110bf3cd45fd68ba985d04b9ea4d5466521966e297ecd8c950c85153a"
 }
 ----
 
@@ -1591,7 +1605,7 @@ curl::
 +
 [source,console]
 ----
-$ curl --header 'Authorization: Bearer rporg_accesstokenhere' --data-urlencode 'name=kiosk-v1.0' --data-urlencode 'uri=https://example.com/kiosk-v1.0.tar.zst' --data-urlencode 'checksum=d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6' https://api.connect.raspberrypi.com/organisation/artefacts
+$ curl --header 'Authorization: Bearer rporg_accesstokenhere' --data-urlencode 'name=kiosk-v1.0' --data-urlencode 'target=linux' --data-urlencode 'uri=https://example.com/kiosk-v1.0.tar.zst' --data-urlencode 'checksum=d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6' --data-urlencode 'manifest_checksum=38110e9110bf3cd45fd68ba985d04b9ea4d5466521966e297ecd8c950c85153a' https://api.connect.raspberrypi.com/organisation/artefacts
 ----
 
 ======
@@ -1606,9 +1620,11 @@ Content-Type: application/json; charset=utf-8
 {
     "id": "ee92e7e6-2c2c-4e7d-9d80-2cce8a6c7e8a",
     "name": "kiosk-v1.0",
+    "target": "linux",
     "type": "uri",
     "uri": "https://example.com/kiosk-v1.0.tar.zst",
     "checksum": "d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6",
+    "manifest_checksum": "38110e9110bf3cd45fd68ba985d04b9ea4d5466521966e297ecd8c950c85153a",
     "expires_at": null,
     "created_at": "2026-02-25T16:09:52Z"
 }
@@ -1625,11 +1641,11 @@ Otherwise, you get one of the following responses:
 |
 
 | **422 Unprocessable Content**
-| The artefact can't be created.
+| The artefact can't be created, for example because a required field is missing, a checksum isn't a hex-encoded SHA-256 checksum, or `+checksum+` and `+manifest_checksum+` are the same.
 a|
 [source,json]
 ----
-{"message":"Validation failed: Name can't be blank"}
+{"message":"Validation failed: Manifest checksum can't be blank"}
 ----
 |===
 
@@ -1672,9 +1688,11 @@ Content-Type: application/json; charset=utf-8
 {
     "id": "ee92e7e6-2c2c-4e7d-9d80-2cce8a6c7e8a",
     "name": "kiosk-v1.0",
+    "target": "linux",
     "type": "uri",
     "uri": "https://example.com/kiosk-v1.0.tar.zst",
     "checksum": "d39fc02ad7878db7f6803f54dfce89346a763a603cb8e62221ba893fee9c5cc6",
+    "manifest_checksum": "38110e9110bf3cd45fd68ba985d04b9ea4d5466521966e297ecd8c950c85153a",
     "expires_at": null,
     "created_at": "2026-02-25T16:09:52Z"
 }
@@ -1749,7 +1767,7 @@ Content-Type: application/json; charset=utf-8
         {
             "id": "fdf45c44-2c0e-4f12-9b04-3a6a1c0d3b8d",
             "state": "failed",
-            "state_reason": "Checksum mismatch",
+            "state_reason": "Download failed: Hash mismatch",
             "device_id": "69739b44-ebb2-468e-9e24-08126dec4925",
             "artefact_id": "ee92e7e6-2c2c-4e7d-9d80-2cce8a6c7e8a",
             "created_at": "2026-02-25T16:09:52Z",
@@ -1765,7 +1783,7 @@ Content-Type: application/json; charset=utf-8
 }
 ----
 
-The `+state+` of each deployment is one of `+queued+`, `+in_progress+`, `+succeeded+`, `+failed+`, `+cancelled+`, or `+invalidated+`. For `+failed+` deployments, `+state_reason+` contains a human-readable explanation of why the deployment failed (for example, when a checksum mismatch occurs or the deployment is superseded by a newer one); for other states it is `+null+`.
+The `+state+` of each deployment is one of `+queued+`, `+in_progress+`, `+succeeded+`, `+failed+`, `+cancelled+`, or `+invalidated+`. For `+failed+` and `+invalidated+` deployments, `+state_reason+` contains a human-readable explanation of why the deployment failed or was invalidated (for example, when a checksum mismatch occurs, the deployment is superseded by a newer one, an uploaded artefact has expired, or the device doesn't support xref:../services/connect.adoc#older-rpi-connect-ota[manifest-only artefacts]); for other states it is `+null+`.
 
 To filter the deployments returned, use the `+state+` parameter in the query string with one of the states listed above. For backwards compatibility, `+state=pending+` returns `+queued+` deployments:
 
@@ -1941,16 +1959,24 @@ Otherwise, you get one of the following responses:
 | The management API access token is invalid.
 |
 
-| **404 Not Found**
-| The device or artefact is not found in the organisation, or the artefact has expired.
-|
-
 | **403 Forbidden**
-| Your organisation's free trial has ended and billing has not been set up.
+| Your organisation's free trial has ended and billing hasn't been set up. See <<set-up-your-subscription,Set up your subscription>>.
 a|
 [source,json]
 ----
 {"message":"Deployments are blocked until billing has been set up"}
+----
+
+| **404 Not Found**
+| The device or artefact is not found in the organisation, or the artefact has expired.
+|
+
+| **422 Unprocessable Content**
+| The artefact's `+target+` doesn't match the type of device you're deploying to.
+a|
+[source,json]
+----
+{"message":"Validation failed: Artefact isn't for this kind of device"}
 ----
 |===
 

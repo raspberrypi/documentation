@@ -10,6 +10,8 @@ include::connect/script-artefacts.adoc[]
 
 include::connect/ab-boot-update.adoc[]
 
+include::connect/artefact-formats.adoc[]
+
 include::connect/deploy-update.adoc[]
 
 include::connect/manage-devices.adoc[]
