@@ -38,7 +38,7 @@ The following instructions are only relevant to Raspberry Pi 4 for which you hav
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Performance* tab in the left-side menu.
 . Use the toggle next to *Case Fan* to turn it on.
 . Enter a number next to *FAN GPIO* to specify which GPIO the fan is connected to. For example, if you plugged your fan into GPIO 14, enter *14*.
@@ -66,7 +66,7 @@ WARNING: Disabling the USB current limit can cause system instability, crashes, 
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Performance* tab in the left-side menu.
 . Use the toggle next to *Disable USB Current Limit* to turn it off and on.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -91,7 +91,7 @@ There are two separate overlay file system settings, which control different thi
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Performance* tab in the left-side menu.
 . Select *Configure* next to *Overlay File System*.
 . Use the toggles to turn on the following settings as needed:

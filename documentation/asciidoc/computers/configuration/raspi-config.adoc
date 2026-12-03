@@ -20,7 +20,7 @@ If your system includes a desktop environment, the desktop GUI provides a visual
 
 Most settings are managed through the *Control Centre*, but some options are available elsewhere on your desktop. For example, you can configure Wi-Fi from the wireless icon in the top-right corner of the system tray on your Raspberry Pi desktop.
 
-To open the Control Centre, select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+To open the Control Centre, select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 
 .How to access the Control Centre from the Raspberry Pi desktop
 image::images/cc-menu.png[Control Center menu option]

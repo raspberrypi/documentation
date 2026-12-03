@@ -16,7 +16,7 @@ After you've enabled SSH, the next step is to connect to connect to your Raspber
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Interfaces* tab in the left-side menu.
 . Use the toggle next to *SSH* to turn it on or off.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -74,7 +74,7 @@ After you've enabled VNC, the next step is to connect to your Raspberry Pi from 
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Interfaces* tab in the left-side menu.
 . Use the toggle next to *VNC* to turn it on or off.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -107,7 +107,7 @@ You can enable SPI from the desktop and using the interactive `raspi-config` TUI
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Interfaces* tab in the left-side menu.
 . Use the toggle next to *SPI* to turn it on or off.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -130,7 +130,7 @@ You can enable I2C from the desktop and using the interactive `raspi-config` TUI
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Interfaces* tab in the left-side menu.
 . Use the toggle next to *I2C* to turn it on or off.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -148,7 +148,7 @@ Enabling the one-wire interface allows your Raspberry Pi to communicate with sim
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Interfaces* tab in the left-side menu.
 . Use the toggle next to *1-Wire* to turn it on or off.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -173,7 +173,7 @@ You can enable and disable these serial port options separately from the desktop
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Interfaces* tab in the left-side menu.
 . Use the toggles to turn on the following settings as needed:
 ** *Serial Port*, which enables and disables UART hardware.
@@ -368,7 +368,7 @@ The system automatically determines whether to enable UART based on which hardwa
 
 [[change-primary-uart]]
 ==== Change the primary UART
-The primary UART is the serial interface assigned to the Linux console and exposed as the `/dev/serial0` device node. The default primary UART differs between models. For more information, see <<primary-and-secondary-uart>>. 
+The primary UART is the serial interface assigned to the Linux console and exposed as the `/dev/serial0` device node. The default primary UART differs between models. For more information, see <<primary-and-secondary-uart>>.
 
 You might want to change the primary UART, for example, to move the serial console onto the 40-pin GPIO header or to free a UART for your own use. How you change it depends on which Raspberry Pi device you have:
 
@@ -398,7 +398,7 @@ By default, the primary UART is assigned to the Linux console. If you want to us
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Interfaces* tab in the left-side menu.
 . Turn on serial port hardware using the toggle next to *Serial Port*.
 . Turn off serial console using the toggle next to *Serial Console*.

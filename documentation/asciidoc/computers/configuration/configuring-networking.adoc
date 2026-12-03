@@ -26,7 +26,7 @@ No other symbols, punctuation, or blank spaces are permitted.
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *System* tab in the left-side menu.
 . Select *Change Hostname*.
 . Enter a new hostname in the *Enter new hostname* field.

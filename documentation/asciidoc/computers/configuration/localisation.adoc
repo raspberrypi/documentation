@@ -44,7 +44,7 @@ For a list of actions, follow the instructions in <<view-shortcuts>>, and then s
 ==== View existing keyboard shortcuts
 To view existing keyboard shortcuts:
 
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Shortcuts* tab in the left-side menu.
 
 This opens a table of existing keyboard shortcuts, with two columns:
@@ -65,7 +65,7 @@ If you want to change the keyboard shortcut itself, you must instead <<delete-sh
 
 To edit the behaviour of an existing keyboard shortcut:
 
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Shortcuts* tab in the left-side menu.
 . Select the keyboard shortcut that you want to edit.
 . Select *Edit* at the bottom of the window. This opens an *Edit Shortcut* window.
@@ -80,7 +80,7 @@ To edit the behaviour of an existing keyboard shortcut:
 ==== Add a keyboard shortcut
 To add a new keyboard shortcut:
 
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Shortcuts* tab in the left-side menu.
 . Check that the shortcut you want to add isn't already in the table. If you create the same shortcut with a different action, the new shortcut action overwrites the old shortcut action.
 . Select *New* at the bottom of the window. This opens an *Edit Shortcut* window.
@@ -96,7 +96,7 @@ To add a new keyboard shortcut:
 ==== Delete a keyboard shortcut
 To delete an existing keyboard shortcut:
 
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Shortcuts* tab in the left-side menu.
 . Select the keyboard shortcut that you want to delete.
 . Select *Delete* at the bottom of the window. This opens a confirmation window.
@@ -110,7 +110,7 @@ You can change the default browser on your Raspberry Pi through the desktop and 
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *System* tab in the left-side menu.
 . Choose between *Chromium* and *Firefox*.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -139,7 +139,7 @@ Configuring locale using the `raspi-config` TUI involves setting the language, r
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Localisation* tab in the left-side menu.
 . Select *Set Locale* next to *Locale*.
 . Choose your language from the *Language* dropdown menu, for example, *en (English)*.
@@ -169,7 +169,7 @@ Configuring your time zone involves first selecting a geographic region (for exa
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Localisation* tab in the left-side menu.
 . Select *Set Timezone* next to *Timezone*.
 . Choose the appropriate geographic area from the *Area* dropdown menu. For example, if you live in the UK, select *Europe*.
@@ -207,7 +207,7 @@ Because the desktop *Control Centre* and `sudo raspi-config` each have their own
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Localisation* tab in the left-side menu.
 . Select *Set Keyboard* next to *Keyboard*.
 . From the *Model* dropdown menu, choose the appropriate keyboard model.
