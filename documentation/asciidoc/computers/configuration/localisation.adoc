@@ -2,7 +2,7 @@
 This section covers how to:
 
 * <<shortcuts>>. View, edit, add, and delete key combinations that perform specified actions on your Raspberry Pi from the desktop.
-* <<browser>>. Choose between Chromium or Firefox from the desktop or from the interactive `raspi-config` TUI; the default browser if you don't choose one during installation is Chromium.
+* <<browser>>. Choose between Chromium or Firefox from the desktop or from the interactive `raspi-config` TUI; if you don't choose a browser during installation, by default one isn't installed.
 * Configure localisation settings from the desktop or from the interactive `raspi-config` TUI, including how to:
 ** <<locale>>, which are the system-wide language and regional settings (country and character set).
 ** <<timezone>>, which is determined by the geographic area and city used to set the local time.
@@ -107,6 +107,9 @@ To delete an existing keyboard shortcut:
 === Change the default browser
 You can change the default browser on your Raspberry Pi through the desktop and using the interactive `raspi-config` TUI. You can choose between *Chromium* and *Firefox*.
 
+If these browsers aren't installed, they cannot be set as the default browser. In the *Control Centre*, options that aren't available are inactive. In the `raspi-config` TUI, you can select a browser that isn't installed, but an error is displayed at the console. Ensure that you
+xref:../computers/configuration.adoc#browser-install[install the browser that you want to use] before setting it as default.
+
 [tabs]
 ======
 Desktop::
@@ -120,6 +123,23 @@ raspi-config::
 . Choose between `Chromium` and `Firefox`.
 . Select `<OK>` and then `<OK>` again.
 . Select `<Finish>` when you're done.
+======
+
+[[browser-install]]
+==== Install a browser
+
+Before you can set your default browser, ensure that it's installed on your system.
+
+[tabs]
+======
+Desktop::
+. Select the browser icon in the top-left corner of the system tray.
+. Select the browser that you want to install.
+. If prompted to authenticate, enter your password.
+Command line::
+. Open the Terminal.
+** To install Firefox, run the command `sudo apt install firefox`
+** To install Chromium, run the command `sudo apt install chromium`
 ======
 
 [[locale]]

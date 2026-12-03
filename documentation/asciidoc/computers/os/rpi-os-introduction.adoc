@@ -15,8 +15,8 @@ WARNING: Back up any important files from your old OS that you don't want to los
 === Editions
 Raspberry Pi OS comes in three editions:
 
-* *Raspberry Pi OS* (desktop with basic software) is the recommended edition offered in Raspberry Pi Imager. It provides a graphical desktop environment and includes applications such as Chromium and Firefox web browsers, VLC media player, and the Thonny Python environment.
-* *Raspberry Pi OS Full* (desktop with basic software and recommended applications), provides the same graphical desktop environment and applications as the default *Raspberry Pi OS* edition, but also includes the LibreOffice suite, KiCad, a Scratch programming environment, and many other applications.
+* *Raspberry Pi OS* (desktop with basic software) is the recommended edition offered in Raspberry Pi Imager. It provides a graphical desktop environment and includes applications such as VLC media player and the Thonny Python environment.
+* *Raspberry Pi OS Full* (desktop with basic software and recommended applications), provides the same graphical desktop environment and applications as the default *Raspberry Pi OS* edition, but also includes Chromium and Firefox browsers, the LibreOffice suite, KiCad, a Scratch programming environment, and many other applications.
 * *Raspberry Pi OS Lite* (a command-line-only version without a graphical desktop). This edition is useful for headless servers, embedded systems, or older Raspberry Pi models, such as the original Raspberry Pi, Raspberry Pi 2, and Raspberry Pi Zero.
 
 === Architecture
