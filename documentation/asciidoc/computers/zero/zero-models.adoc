@@ -181,7 +181,7 @@ Raspberry Pi Zero is a more compact version of classic Raspberry Pi models, with
 .Raspberry Pi Zero
 image::images/zero1.jpg[width="80%"]
 
-The dimensions of a Raspberry Pi Zero are approximately 65 mm × 30 mm. For more detailed measurements, see the https://pip.raspberrypi.com/documents/RP-008366-DS[mechanical drawing for Raspberry Pi Zero]. For an engineering diagram of the electrical circuits, components, and pin connections, see the https://pip.raspberrypi.com/documents/RP-008365-DS[schematc drawings for Raspberry Pi Zero].
+The dimensions of a Raspberry Pi Zero are approximately 65 mm × 30 mm. For more detailed measurements, see the https://pip.raspberrypi.com/documents/RP-008365-DS[mechanical drawing for Raspberry Pi Zero]. For an engineering diagram of the electrical circuits, components, and pin connections, see the https://pip.raspberrypi.com/documents/RP-008366-DS[schematic drawings for Raspberry Pi Zero].
 
 There are also a mechanical drawings for Raspberry Pi Zero cases:
 
