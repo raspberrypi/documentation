@@ -2,7 +2,7 @@
 This section covers how to:
 
 * <<shortcuts>>. View, edit, add, and delete key combinations that perform specified actions on your Raspberry Pi from the desktop.
-* <<browser>>. Choose between Chromium or Firefox from the desktop or from the interactive `raspi-config` TUI; the default browser if you don't choose one during installation is Chromium.
+* <<browser>>. Choose between Chromium or Firefox from the desktop or from the interactive `raspi-config` TUI; if you don't choose a browser during installation, by default one isn't installed.
 * Configure localisation settings from the desktop or from the interactive `raspi-config` TUI, including how to:
 ** <<locale>>, which are the system-wide language and regional settings (country and character set).
 ** <<timezone>>, which is determined by the geographic area and city used to set the local time.
@@ -44,7 +44,7 @@ For a list of actions, follow the instructions in <<view-shortcuts>>, and then s
 ==== View existing keyboard shortcuts
 To view existing keyboard shortcuts:
 
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Shortcuts* tab in the left-side menu.
 
 This opens a table of existing keyboard shortcuts, with two columns:
@@ -65,7 +65,7 @@ If you want to change the keyboard shortcut itself, you must instead <<delete-sh
 
 To edit the behaviour of an existing keyboard shortcut:
 
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Shortcuts* tab in the left-side menu.
 . Select the keyboard shortcut that you want to edit.
 . Select *Edit* at the bottom of the window. This opens an *Edit Shortcut* window.
@@ -80,7 +80,7 @@ To edit the behaviour of an existing keyboard shortcut:
 ==== Add a keyboard shortcut
 To add a new keyboard shortcut:
 
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Shortcuts* tab in the left-side menu.
 . Check that the shortcut you want to add isn't already in the table. If you create the same shortcut with a different action, the new shortcut action overwrites the old shortcut action.
 . Select *New* at the bottom of the window. This opens an *Edit Shortcut* window.
@@ -96,7 +96,7 @@ To add a new keyboard shortcut:
 ==== Delete a keyboard shortcut
 To delete an existing keyboard shortcut:
 
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Shortcuts* tab in the left-side menu.
 . Select the keyboard shortcut that you want to delete.
 . Select *Delete* at the bottom of the window. This opens a confirmation window.
@@ -107,10 +107,13 @@ To delete an existing keyboard shortcut:
 === Change the default browser
 You can change the default browser on your Raspberry Pi through the desktop and using the interactive `raspi-config` TUI. You can choose between *Chromium* and *Firefox*.
 
+If these browsers aren't installed, they cannot be set as the default browser. In the *Control Centre*, options that aren't available are inactive. In the `raspi-config` TUI, you can select a browser that isn't installed, but an error is displayed at the console. Ensure that you
+xref:../computers/configuration.adoc#browser-install[install the browser that you want to use] before setting it as default.
+
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *System* tab in the left-side menu.
 . Choose between *Chromium* and *Firefox*.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -120,6 +123,23 @@ raspi-config::
 . Choose between `Chromium` and `Firefox`.
 . Select `<OK>` and then `<OK>` again.
 . Select `<Finish>` when you're done.
+======
+
+[[browser-install]]
+==== Install a browser
+
+Before you can set your default browser, ensure that it's installed on your system.
+
+[tabs]
+======
+Desktop::
+. Select the browser icon in the top-left corner of the system tray.
+. Select the browser that you want to install.
+. If prompted to authenticate, enter your password.
+Command line::
+. Open the Terminal.
+** To install Firefox, run the command `sudo apt install firefox`
+** To install Chromium, run the command `sudo apt install chromium`
 ======
 
 [[locale]]
@@ -139,7 +159,7 @@ Configuring locale using the `raspi-config` TUI involves setting the language, r
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Localisation* tab in the left-side menu.
 . Select *Set Locale* next to *Locale*.
 . Choose your language from the *Language* dropdown menu, for example, *en (English)*.
@@ -169,7 +189,7 @@ Configuring your time zone involves first selecting a geographic region (for exa
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Localisation* tab in the left-side menu.
 . Select *Set Timezone* next to *Timezone*.
 . Choose the appropriate geographic area from the *Area* dropdown menu. For example, if you live in the UK, select *Europe*.
@@ -207,7 +227,7 @@ Because the desktop *Control Centre* and `sudo raspi-config` each have their own
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Localisation* tab in the left-side menu.
 . Select *Set Keyboard* next to *Keyboard*.
 . From the *Model* dropdown menu, choose the appropriate keyboard model.

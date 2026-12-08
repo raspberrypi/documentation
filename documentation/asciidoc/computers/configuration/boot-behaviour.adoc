@@ -15,7 +15,7 @@ You can choose whether to boot your Raspberry Pi to console or to desktop when y
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *System* tab in the left-side menu.
 . Next to *Boot*, choose either *To desktop* or *To CLI.* Selecting *To CLI* turns off desktop auto login, requiring you to enter your password if you change this setting back to *To desktop* in the future.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -43,7 +43,7 @@ You can choose whether to show the Raspberry Pi graphical splash screen instead 
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *System* tab in the left-side menu.
 . Use the toggle next to *Splash Screen* to add or remove the graphical splash screen at boot.
 . Select *Close* in the bottom-right corner of the *Control Centre*.
@@ -113,7 +113,7 @@ If the image appears upside down when booting, edit the  <<file-reqs, `convert` 
 
 The following method requires editing system files and manually updating the `initramfs`.
 
-1. Use the following command to open `/boot/firmware/cmdline.txt` in a text editor as an administrator: 
+1. Use the following command to open `/boot/firmware/cmdline.txt` in a text editor as an administrator:
 +
 [source,console]
 ----
@@ -183,10 +183,10 @@ The following standard entries define how your Raspberry Pi identifies its hardw
 
 |`root`
 |Defines the location of the root filesystem (where the OS lives).
-|For example, `root=/dev/mmcblk0p2` means multimedia card block-device 0, partition 2 (for the second partition on the microSD card). 
+|For example, `root=/dev/mmcblk0p2` means multimedia card block-device 0, partition 2 (for the second partition on the microSD card).
 
 |`rootfstype`
-|Specifies the format of the partition (the type of filesystem the `rootfs` uses). 
+|Specifies the format of the partition (the type of filesystem the `rootfs` uses).
 |For example, `rootfstype=ext4`.
 
 |quiet

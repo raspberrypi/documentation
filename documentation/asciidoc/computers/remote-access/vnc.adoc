@@ -21,11 +21,11 @@ TIP: When enabled, you can access your WayVNC configuration at `/etc/wayvnc/`.
 ==== Enable VNC Server Graphically
 
 . Boot into the graphical desktop on your Raspberry Pi.
-. Select the Raspberry Pi icon in the system tray of your desktop.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar.
 . Select *Preferences* > *Control Centre* from the menu.
 +
 --
-image::images/raspberry-pi-configuration.png[alt="Select Control Centre from the Preferences menu in the system tray",width="80%"]
+image::images/raspberry-pi-configuration.png[alt="Select Control Centre from the Preferences menu",width="80%"]
 --
 . Navigate to the *Interfaces* tab.
 . Toggle the radio button next to *VNC* into the active position.

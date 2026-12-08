@@ -14,6 +14,8 @@ For instructions, and for more information about user account management, see xr
 
 To ensure your system has the latest security features, we recommend that you keep your software up to date. For more information, see  xref:../computers/os.adoc#update-software[Update your current Raspberry Pi software] in the *Raspberry Pi OS* page.
 
+We release daily updates for Raspberry Pi OS. Because of the rapid rate at which vulnerabilities are detected and exploited by AI tools, we recommend that you install these updates daily or if that's not feasible, at least once a week.
+
 Only the most recent major release of Raspberry Pi OS is updated with all the latest security fixes. We therefore recommend that you also upgrade to the most recent major release when it becomes available (for example, from Bookworm to Trixie). For instructions on upgrading your OS, see xref:../computers/os.adoc#upgrade[Upgrade to a new major version].
 
 *Upgrading* to the most recent major release is different from *updating* your Raspberry Pi OS:

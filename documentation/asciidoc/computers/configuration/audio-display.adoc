@@ -139,7 +139,7 @@ On systems without a desktop environment (running in console mode), display sett
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Screens* tab in the left-side menu.
 . Select the screen that you want to configure by one of the following methods:
 ** Right-click the box representing the screen that you want to configure.
@@ -193,7 +193,7 @@ You can configure screen blanking through the desktop GUI, using the `raspi-conf
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and go to *Preferences > Control Centre*.
 . Open the *Display* tab in the left-side menu.
 . Use the toggle to turn *Screen Blanking* on or off.
 +
@@ -300,7 +300,7 @@ You can configure your Raspberry Pi to show an onscreen keyboard and choose whic
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *Display* tab in the left-side menu.
 . Choose one of the following options from the *On-screen keyboard* dropdown menu:
 ** *Enabled always*, which means the keyboard is always onscreen.

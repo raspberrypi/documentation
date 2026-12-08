@@ -116,7 +116,7 @@ When you create a new user, their home directory is automatically created at `/h
 
 [[grant-user-access]]
 === Grant user access permissions
-You can grant a user specific permissions by adding them to system groups. 
+You can grant a user specific permissions by adding them to system groups.
 
 Run the following command, replacing `<username>` with the new user's username. Including the `sudo` group in the following command gives the user superuser privileges.
 
@@ -164,7 +164,7 @@ You can change password for the current user from the desktop, the TUI, or the c
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *System* tab in the left-side menu.
 . Select *Change Password*.
 . In the *Enter new password* field, enter a new password.
@@ -207,7 +207,7 @@ If other people might have access to your Raspberry Pi, for example in a shared 
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *System* tab in the left-side menu.
 . To configure your Raspberry Pi to require a password when you boot into the console, turn off *Console Auto Login* using the respective toggle.
 . To configure your Raspberry Pi to require a password when you boot into the desktop, turn off *Desktop Auto Login* using the respective toggle.
@@ -243,7 +243,7 @@ NOTE: Installations of Raspberry Pi OS from before version 6.2 (April 2026) don'
 [tabs]
 ======
 Desktop::
-. Select the Raspberry Pi icon in the top-left corner of the system tray and then go to *Preferences > Control Centre*.
+. Select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 . Open the *System* tab in the left-side menu.
 . Use the toggle next to *Admin Password* to turn off the password requirement for `sudo` commands.
 . Select *Close* in the bottom-right corner of the *Control Centre*.

@@ -9,7 +9,7 @@ workflows:
         - 'actions/setup-python@v7.1.0'
         - 'actions/upload-artifact@v7.0.2'
         - 'carlosperate/arm-none-eabi-gcc-action@v1.14.1'
-        - 'ruby/setup-ruby@v1.343.0'
+        - 'ruby/setup-ruby@v1.345.0'
     '.github/workflows/build.yml': []
     '.github/workflows/check_cr.yml':
         - 'actions/checkout@v7.0.1'
@@ -48,8 +48,8 @@ dependencies:
         commit: 'sha1-49f4db4520f840e77ab1e99b24cfac2c540a21b1'
         owner_id: 4189262
         repo_id: 418184053
-    'ruby/setup-ruby@v1.343.0':
-        ref: 'v1.343.0'
-        commit: 'sha1-be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18'
+    'ruby/setup-ruby@v1.345.0':
+        ref: 'v1.345.0'
+        commit: 'sha1-145243922b4465b78e04dd66294782c7de45901f'
         owner_id: 210414
         repo_id: 231208785

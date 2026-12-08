@@ -12,6 +12,8 @@ If, instead of updating your current operating system, you want to upgrade from 
 === Update your current Raspberry Pi software
 Keep the software on your Raspberry Pi up to date. This helps to keep your Raspberry Pi secure from https://cve.mitre.org/index.html[vulnerabilities] and ensures that you get the latest bug fixes. It also updates your Linux kernel and firmware.
 
+We release daily updates for Raspberry Pi OS. Because of the rapid rate at which vulnerabilities are detected and exploited by AI tools, we recommend that you install these updates daily or if that's not feasible, at least once a week.
+
 The following instructions describe how to keep your _current_ installation of *Raspberry Pi OS* up to date within the same major version of the operating system you're running (for example, Trixie). They don't upgrade your Raspberry Pi OS to a new major release (for example, from Bookworm to Trixie). For instructions on upgrading your OS, see <<upgrade>>.
 
 We recommend using APT to keep your Raspberry Pi software up to date. You can also use APT to find a specific package or tool, inspect a package's metadata, install a specific package, and uninstall a specific package. For instructions, see <<manage-software>>.
