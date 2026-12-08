@@ -390,6 +390,12 @@
     "related": {
         "title": "Related resources",
         "subitems": [
+              {
+                "title": "Quick start guides",
+                "description": "Quick start guides for many popular Raspberry Pi products",
+                "image": "full-sized/Quick-start-guide.png",
+                "url": "https://www.raspberrypi.com/quickstart/"
+            },
             {
                 "title": "Product Information Portal",
                 "description": "Documents, reports, and notices for all Raspberry Pi products",
