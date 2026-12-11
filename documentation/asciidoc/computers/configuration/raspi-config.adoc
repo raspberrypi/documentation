@@ -18,7 +18,7 @@ Some other settings can only be configured from the command line or in console m
 === Desktop GUI
 If your system includes a desktop environment, the desktop GUI provides a visual, interactive layer for Raspberry Pi OS. When connected to a display, this interface allows you to control your Raspberry Pi using icons, menus, windows, and a pointer.
 
-Most settings are managed through the *Control Centre*, but some options are available elsewhere on your desktop. For example, you can configure Wi-Fi from the wireless icon in the top-right corner of the system tray on your Raspberry Pi desktop.
+Most settings are managed through the *Control Centre*, but some options are available elsewhere on your desktop. For example, you can configure Wi-Fi from the wireless icon in the top-right corner of the taskbar on your Raspberry Pi desktop.
 
 To open the Control Centre, select the Raspberry Pi icon in the top-left corner of the taskbar and then go to *Preferences > Control Centre*.
 

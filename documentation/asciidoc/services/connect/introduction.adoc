@@ -17,7 +17,7 @@ Connect has two parts:
 
 | **Connect client**
 | Software that runs on your Raspberry Pi and links it to your Connect account.
-| Use the Connect icon in the system tray, or the `rpi-connect` command.
+| Use the Connect icon in the top-right corner of the taskbar, or the `rpi-connect` command.
 |===
 
 The Connect client is installed by default on Raspberry Pi OS, but it's turned off until you <<link-connect,turn it on and link your device>>. There are two variants:

@@ -307,7 +307,7 @@ $ pinctrl 22 dl
 
 === Controlling the digital volume
 
-If you're using the Raspberry Pi OS desktop environment, you can use the volume slider in the system tray.
+If you're using the Raspberry Pi OS desktop environment, you can use the volume slider in the top-right corner of the taskbar.
 
 To adjust the audio output volume on your audio board in a headless setup, use AlsaMixer:
 

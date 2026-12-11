@@ -21,10 +21,10 @@ The Connect client is installed by default on Raspberry Pi OS, but it's turned o
 Desktop::
 +
 . Power on your Raspberry Pi.
-. Select the Connect icon in the system tray, then select **Turn On Raspberry Pi Connect**.
+. Select the Connect icon in the top-right corner of the taskbar, then select **Turn On Raspberry Pi Connect**.
 +
-.The Connect menu in the system tray.
-image::images/turn-on-connect.png[alt="The Connect menu in the system tray, showing the Turn On Raspberry Pi Connect option.",width="100%"]
+.The Connect menu in the taskbar.
+image::images/turn-on-connect.png[alt="The Connect menu, showing the Turn On Raspberry Pi Connect option.",width="100%"]
 +
 If the device isn't linked to an account yet, a browser opens so that you can sign in with your Raspberry Pi ID. Continue with <<sign-in-raspberry-pi-id,Sign in with your Raspberry Pi ID>>.
 
@@ -88,7 +88,7 @@ image::images/new-organisation-device.png[alt="The Connect page, showing the new
 +
 . Select **Create device and sign in**.
 +
-To sign in again later, select the Connect icon in the system tray, then select **Sign In...**.
+To sign in again later, select the Connect icon in the top-right corner of the taskbar, then select **Sign In...**.
 
 Command line::
 +
@@ -151,7 +151,7 @@ To provision many devices with device identities, see xref:../services/connect-f
 [[link-connect-result]]
 ==== When your device is linked
 
-* The Connect icon in the system tray turns blue to show that the client is signed in.
+* The Connect icon in the top-right corner of the taskbar turns blue to show that the client is signed in.
 * Connect sends a notification to your Raspberry Pi ID email address to tell you that a new device is linked to your account. Devices linked to an organisation with an auth key or a device identity don't send an email; instead, the sign-in is recorded in the organisation's xref:../services/connect-for-organisations.adoc#audit-log[audit log].
 +
 image::images/sign-in-email.png[alt="The email notification sent when a new device is linked to a Connect account.",width="100%"]

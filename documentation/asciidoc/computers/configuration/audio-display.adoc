@@ -22,7 +22,7 @@ If you've connected an audio device through the jack on the back of a Raspberry 
 +
 To change the audio output destination through the desktop:
 +
-. Right-click the volume icon in the top-right corner of the system tray on your desktop. This opens the audio output selector.
+. Right-click the volume icon in the top-right corner of the taskbar. This opens the audio output selector.
 . Select the audio output of the device that you want to use.
 CLI::
 . *List your audio devices.* Open the Terminal on your Raspberry Pi and then run the following command:
@@ -56,7 +56,7 @@ A device profile defines how an audio device is configured and what capabilities
 [tabs]
 ======
 Desktop::
-. Right-click the volume icon in the top-right corner of the system tray on your desktop.
+. Right-click the volume icon in the top-right corner of the taskbar.
 . Select *Device Profiles*.
 . Choose from one of the following options:
 ** *Off.* Turns off audio output for the Raspberry Pi.

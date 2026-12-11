@@ -507,7 +507,7 @@ Raspberry Pi OS _Bookworm_ and later include the **Squeekboard on-screen keyboar
 
 With Touch Display 2, this keyboard automatically appears when you can enter text. It automatically disappears when you can't.
 
-For applications that don't support text entry detection, you can manually show or hide the keyboard by selecting the keyboard icon at the top-right of the taskbar.
+For applications that don't support text entry detection, you can manually show or hide the keyboard by selecting the keyboard icon at the top-right corner of the taskbar.
 
 To always show, or to always disable, the on-screen keyboard using the Raspberry Pi graphical interface:
 

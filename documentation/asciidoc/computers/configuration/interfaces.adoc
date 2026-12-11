@@ -39,10 +39,10 @@ After you've enabled Raspberry Pi Connect, the next step is to link a Raspberry 
 [tabs]
 ======
 Desktop::
-Raspberry Pi connect is enabled and disabled from the Raspberry Pi Connect icon in the system tray in the top right of your desktop GUI. The Raspberry Pi Connect icon is two small squares connected by a circle.
+Raspberry Pi Connect is enabled and disabled from the Raspberry Pi Connect icon in the top-right corner of the taskbar. The Raspberry Pi Connect icon is two small squares connected by a circle.
 
-* To enable Raspberry Pi Connect from the desktop, select the Raspberry Pi Connect icon in the top right of the system tray and then select *Turn On Raspberry Pi Connect*.
-* To disable Raspberry Pi Connect from the desktop, select the Raspberry Pi Connect icon in the top right of the system tray and then select *Turn off Raspberry Pi Connect*.
+* To enable Raspberry Pi Connect from the desktop, select the Raspberry Pi Connect icon in the top-right corner of the taskbar and then select *Turn On Raspberry Pi Connect*.
+* To disable Raspberry Pi Connect from the desktop, select the Raspberry Pi Connect icon in the top-right corner of the taskbar and then select *Turn off Raspberry Pi Connect*.
 raspi-config::
 . Open the Terminal and run `sudo raspi-config`.
 . Use the keyboard to navigate to and select `3 Interface Options > RPi Connect`.
