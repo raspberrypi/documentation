@@ -243,7 +243,7 @@ $ cat /sys/module/kernel/parameters/consoleblank
 You can change the screen blanking timeout by editing the `autostart` file in `/home/<username>/.config/labwc`:
 
 . In a text editor, open `/home/<username>/.config/labwc/autostart`, replacing `<username>` with your actual username.
-. Edit `timeout 600` to the appropriate timeout in seconds (for example, `timeout=300` for 5 minutes). The minimmum timeout is one second.
+. Edit `timeout 300` to the appropriate timeout in seconds (for example, `timeout=300` for 5 minutes). The minimum timeout is one second.
 . Save the file and exit the editor.
 . Reboot your Raspberry Pi for the change to take effect.
 
