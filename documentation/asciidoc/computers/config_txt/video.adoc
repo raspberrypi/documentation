@@ -62,6 +62,8 @@ Set to `1` to enable composite video output and `0` to disable. On Flagship mode
 |1
 |===
 
+The `enable_tvout` setting applies only to Raspberry Pi 4 devices and earlier. Raspberry Pi 5 devices and later ignore the setting.
+
 On supported models, you must disable HDMI output to enable composite output. HDMI output is disabled when no HDMI display is detected. Set `enable_tvout=0` to prevent composite being enabled when HDMI is disabled.
 
 To enable composite output, append `,composite` to the end of the `dtoverlay=vc4-kms-v3d` line in xref:../computers/config_txt.adoc#what-is-config-txt[`/boot/firmware/config.txt`]:
@@ -71,23 +73,38 @@ To enable composite output, append `,composite` to the end of the `dtoverlay=vc4
 dtoverlay=vc4-kms-v3d,composite
 ----
 
-By default, this outputs composite NTSC video. To choose a different mode, instead append the following to the single line in `/boot/firmware/cmdline.txt`:
+By default, this outputs composite NTSC video.
+
+==== Choose a video mode and display the desktop
+
+Composite connectors report their connection status as unknown. The Raspberry Pi OS desktop requires a connector that reports a connected display. To choose a video mode and display the desktop over composite output, append a `video` entry to the single line in `/boot/firmware/cmdline.txt`. For example, to use NTSC:
 
 [source,ini]
 ----
-vc4.tv_norm=<video_mode>
+video=Composite-1:720x480@60ie,tv_mode=NTSC
 ----
 
-Replace the `<video_mode>` placeholder with one of the following values:
+The `e` at the end of the mode forces the composite connector on, so the desktop starts on it.
 
-* `NTSC`
-* `NTSC-J`
-* `NTSC-443`
-* `PAL`
-* `PAL-M`
-* `PAL-N`
-* `PAL60`
-* `SECAM`
+To use a different video mode, use the entry for that mode from the following table, replacing `<video_mode>` with the mode you want:
+
+.Composite video modes and their `cmdline.txt` entries
+[cols="1,2", options="header"]
+|===
+| Video modes | Entry in `cmdline.txt`
+
+| `NTSC`, `NTSC-J`, `NTSC-443`, and `PAL-M`
+| `video=Composite-1:720x480@60ie,tv_mode=<video_mode>`
+
+| `PAL`, `PAL-N`, and `SECAM`
+| `video=Composite-1:720x576@50ie,tv_mode=<video_mode>`
+|===
+
+`SECAM` is available on Raspberry Pi 4 devices and earlier.
+
+NOTE: The `tv_mode` setting replaces the `vc4.tv_norm` kernel parameter, and we recommend `tv_mode` for all models. On Raspberry Pi 4 devices and earlier, `vc4.tv_norm` still works with the Raspberry Pi kernel.
+
+For more information about the `video` parameter, see https://www.kernel.org/doc/html/latest/fb/modedb.html[modedb default video mode support].
 
 === LCD displays and touchscreens
 
