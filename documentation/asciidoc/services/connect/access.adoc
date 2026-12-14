@@ -45,7 +45,7 @@ While a screen-sharing session is in progress:
 +
 image::images/screen-sharing-in-progress.png[alt="The Connect Devices tab, showing a green dot next to the Screen sharing badge to indicate an active session.",width="100%"]
 +
-* On the device, a desktop notification appears when the session starts, and the Connect icon in the system tray rotates. To stop the icon rotating, see <<disabling-the-animated-icon,Turn off icon animation>>. Notifications are shown through the taskbar, so they only appear on Raspberry Pi OS Desktop while the taskbar is running.
+* On the device, a desktop notification appears when the session starts, and the Connect icon in the taskbar rotates. To stop the icon rotating, see <<disabling-the-animated-icon,Turn off icon animation>>. 
 +
 image::images/screen-sharing-notification.png[alt="The Raspberry Pi desktop, showing the notification New screen sharing session started.",width="100%"]
 
@@ -101,12 +101,12 @@ WARNING: If you disallow both screen sharing and remote shell access from within
 ====
 Desktop::
 +
-On your Raspberry Pi, select the Connect icon in the system tray, then:
+On your Raspberry Pi, select the Connect icon in the top-right corner of the taskbar, then:
 +
 * To disallow screen sharing, deselect **Allow Screen Sharing**.
 * To allow screen sharing, select **Allow Screen Sharing**.
 +
-image::images/disallow-screen-sharing.png[alt="The Connect menu in the system tray, with Allow Screen Sharing deselected and Allow Remote Shell Access selected.",width="100%"]
+image::images/disallow-screen-sharing.png[alt="The Connect menu, with Allow Screen Sharing deselected and Allow Remote Shell Access selected.",width="100%"]
 
 Command line::
 +
@@ -186,7 +186,7 @@ WARNING: If you disallow both screen sharing and remote shell access from within
 ====
 Desktop::
 +
-On your Raspberry Pi, select the Connect icon in the system tray, then:
+On your Raspberry Pi, select the Connect icon in the top-right corner of the taskbar, then:
 +
 * To disallow remote shell access, deselect **Allow Remote Shell Access**.
 * To allow remote shell access, select **Allow Remote Shell Access**.

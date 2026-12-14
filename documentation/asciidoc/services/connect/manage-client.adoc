@@ -1,19 +1,19 @@
 [[manage-the-connect-client]]
 == Manage the Connect client
 
-The Connect client is the software on your Raspberry Pi that links it to your Connect account. You can control it from the Connect menu in the system tray, or with the `rpi-connect` command. If you use Connect Lite, the command is still `rpi-connect`, but the package name is `rpi-connect-lite`.
+The Connect client is the software on your Raspberry Pi that links it to your Connect account. You can control it from the Connect menu in the taskbar, or with the `rpi-connect` command. If you use Connect Lite, the command is still `rpi-connect`, but the package name is `rpi-connect-lite`.
 
 [[connect-menu]]
 === The Connect menu
 
-On Raspberry Pi OS Desktop, select the Connect icon in the system tray to open the Connect menu. From the menu, you can:
+On Raspberry Pi OS Desktop, select the Connect icon in the top-right corner of the taskbar to open the Connect menu. From the menu, you can:
 
 * Turn Connect on and off.
 * Sign in to and out of Connect.
 * <<allow-disallow-screen-sharing,Allow and disallow screen sharing>>.
 * <<allow-disallow-remote-shell,Allow and disallow remote shell access>>.
 
-image::images/turn-on-connect.png[alt="The Connect menu in the system tray, showing the Turn On Raspberry Pi Connect option.",width="100%"]
+image::images/turn-on-connect.png[alt="The Connect menu, showing the Turn On Raspberry Pi Connect option.",width="100%"]
 
 The Connect icon shows the client's state:
 
@@ -57,7 +57,7 @@ Turning Connect off doesn't change whether screen sharing and remote shell acces
 ====
 Desktop::
 +
-Select the Connect icon in the system tray, then select **Turn On Raspberry Pi Connect** or **Turn Off Raspberry Pi Connect**.
+Select the Connect icon in the top-right corner of the taskbar, then select **Turn On Raspberry Pi Connect** or **Turn Off Raspberry Pi Connect**.
 
 Command line::
 +
@@ -108,7 +108,7 @@ To stop using a device with Connect completely, <<remove-a-device,remove it from
 
 To sign the Connect client out of your account, do one of the following:
 
-* On the device, select the Connect icon in the system tray, then select **Sign Out**.
+* On the device, select the Connect icon in the top-right corner of the taskbar, then select **Sign Out**.
 * On the device, run the following command:
 +
 [source,console]
@@ -189,9 +189,9 @@ $ sudo systemd-run --collect --unit=rpi-connect-repair dpkg --configure -a
 [[disabling-the-animated-icon]]
 === Turn off icon animation
 
-By default, the Connect icon in the system tray rotates while a screen-sharing or remote shell session is in progress. To show a static icon instead:
+By default, the Connect icon in the taskbar rotates while a screen-sharing or remote shell session is in progress. To show a static icon instead:
 
-. Right-click the Connect icon in the system tray, then select **Configure Plugin...**.
+. Right-click the Connect icon in the top-right corner of the taskbar, then select **Configure Plugin...**.
 +
 image::images/configure-plugin.png[alt="The right-click menu of the Connect icon, showing the Configure Plugin option.",width="100%"]
 +
@@ -201,4 +201,4 @@ image::images/disable-animate-icon.png[alt="The Connect plugin settings, showing
 
 When a session is in progress, the icon now changes to a solid blue circle instead of rotating.
 
-image::images/static-icon.png[alt="The system tray, showing the Connect icon as a solid blue circle during a remote shell session.",width="100%"]
+image::images/static-icon.png[alt="The taskbar, showing the Connect icon as a solid blue circle during a remote shell session.",width="100%"]

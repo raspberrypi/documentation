@@ -133,7 +133,7 @@ Before you can set your default browser, ensure that it's installed on your syst
 [tabs]
 ======
 Desktop::
-. Select the browser icon in the top-left corner of the system tray.
+. Select the browser icon in the top-left corner of the taskbar.
 . Select the browser that you want to install.
 . If prompted to authenticate, enter your password.
 Command line::

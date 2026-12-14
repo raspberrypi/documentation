@@ -35,7 +35,7 @@ NOTE: The device **Settings** page only appears for users who can administer the
 [[remove-a-device]]
 === Remove a device from your account
 
-Removing a device unlinks it from your Connect account. Connect also signs out the Connect client on the device: the Connect icon in the system tray turns grey, and the Connect menu shows **Sign In...** instead of **Sign Out**.
+Removing a device unlinks it from your Connect account. Connect also signs out the Connect client on the device: the Connect icon in the taskbar turns grey, and the Connect menu shows **Sign In...** instead of **Sign Out**.
 
 To remove a device:
 

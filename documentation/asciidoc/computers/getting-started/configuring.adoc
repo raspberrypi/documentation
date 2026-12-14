@@ -103,7 +103,7 @@ image::images/initial-setup/launch.png[alt="Setup complete.",width="100%"]
 === Configuration changes
 You can reconfigure your Raspberry Pi from the command line or the desktop.
 
-To reconfigure from the desktop, open the Raspberry Pi icon in the top-left corner, then navigate to *Preferences > Control Centre*.
+To reconfigure from the desktop, open the Raspberry Pi icon in the top-left corner of the taskbar, then navigate to *Preferences > Control Centre*.
 
 To reconfigure from the Terminal, enter `sudo raspi-config` to open the *Control Centre*.
 
