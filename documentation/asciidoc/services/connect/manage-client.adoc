@@ -81,6 +81,7 @@ $ rpi-connect off
 
 There are several ways to stop using Connect on a device. They have different effects:
 
+.Ways to stop using Raspberry Pi Connect on a device
 [cols="1,2,2,2",options="header"]
 |===
 | Action | Where | What happens | To use Connect again

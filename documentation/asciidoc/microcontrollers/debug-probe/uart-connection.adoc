@@ -2,10 +2,11 @@
 
 Ensure that the Debug Probe is connected to the UART pins of your Raspberry Pi Pico.
 
-image:images/wiring.png[width="80%"]
+image:images/wiring.png[alt="Debug Probe UART cable wired to the UART pins of a Raspberry Pi Pico H on a breadboard, with an SWD cable to its debug connector",width="80%"]
 
 The default pins for Raspberry Pi Pico UART0 are as follows:
 
+.Default UART0 pins on Raspberry Pi Pico
 [cols="1,1,1"]
 |===
 | Default UART0 | Physical Pin | GPIO Pin
@@ -54,7 +55,7 @@ On opening `minicom`, you see "Hello, world!" printed to the console.
 
 For terminal programs that support it, a description of the USB serial UART is advertised in the USB device description.
 
-image::images/description.jpg[width="60%"]
+image::images/description.jpg[alt="Serial terminal port list showing the Debug Probe with its unique serial number",width="60%"]
 
 The unique serial number in this description means that on Windows your COM port numbering is "sticky" per device, and will allow you to write `udev` rules to associate a named device node with a particular Debug Probe.
 

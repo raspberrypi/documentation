@@ -3,10 +3,11 @@
 https://www.raspberrypi.com/products/touch-display-2/[Raspberry Pi Touch Display 2] is a touchscreen LCD that is available in 5-inch, 7-inch, and 10-inch versions. It is intended for interactive use cases like tablets, entertainment systems, and information dashboards.
 
 .The Raspberry Pi Touch Display 2.
-image::images/touch-display-2-hero.jpg[width="100%"]
+image::images/touch-display-2-hero.jpg[alt="Raspberry Pi Touch Display 2 showing the Raspberry Pi OS desktop in portrait orientation",width="100%"]
 
 == Compatibility
 
+.Touch Display 2 compatibility
 [cols="1,1,1,1"]
 |===
 |Touch Display 2|Compatible With |Incompatible With |Multiple Touch Display 2 Support
@@ -70,6 +71,7 @@ Touch Display 2 has the following features:
 === Dimensions
 Touch Display 2 has the following dimensions:
 
+.Touch Display 2 dimensions
 [cols="1,1,1,1,1"]
 |===
 |*Touch Display 2*
@@ -100,6 +102,7 @@ Touch Display 2 has the following dimensions:
 === Hardware
 The Touch Display 2 box contains the following:
 
+.Contents of the Touch Display 2 box
 [cols="2,1,3,2"]
 |===
 |Touch Display 2|Screws |Flat Flexible Cable |GPIO Power Cable
@@ -122,6 +125,7 @@ image::images/touch-display-2-whats-in-the-box.jpg["Parts included in the Touch 
 
 === Connections
 
+.Touch Display 2 connections and cables
 [cols="1,3,2"]
 |===
 | Touch Display 2 |*DSI Connector* (carries video and touch data) |*GPIO Header* (carries power)
@@ -582,6 +586,7 @@ To modify the Device Tree overlay in the boot configuration:
 
 === Device Tree options
 
+.Touch Display 2 device tree parameters
 [cols="1,2", options="header"]
 |===
 | Parameter | Action

@@ -8,6 +8,7 @@ This stage applies a https://en.wikipedia.org/wiki/Sobel_operator[Sobel filter] 
 
 You can configure this stage with the following parameters:
 
+.Parameters for `sobel_cv`
 [cols="1,3"]
 |===
 | `ksize` | Kernel size of the Sobel filter
@@ -36,7 +37,8 @@ This stage uses the OpenCV Haar classifier to detect faces in an image. It retur
 
 You can configure this stage with the following parameters:
 
-[cols=",3]
+.Parameters for `face_detect_cv`
+[cols="1,3"]
 |===
 | `cascade_name` | Name of the file where the Haar cascade can be found
 | `scaling_factor` | Determines range of scales at which the image is searched for faces
@@ -87,6 +89,7 @@ This stage does not output any metadata, but it writes metadata found in `annota
 
 You can configure this stage with the following parameters:
 
+.Parameters for `annotate_cv`
 [cols="1,3"]
 |===
 | `text` | The text string to be written

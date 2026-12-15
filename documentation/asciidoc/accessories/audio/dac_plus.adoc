@@ -2,12 +2,13 @@
 
 Raspberry Pi DAC{plus} is a high-resolution audio output HAT that provides 24-bit 192 kHz digital audio output.
 
-image::images/DAC+_Board_Diagram.jpg[width="80%"]
+image::images/DAC+_Board_Diagram.jpg[alt="Labelled DAC+ board: GPIO header, power LED, EEPROM write enable, phono (RCA) outputs, and headphone socket",width="80%"]
 
 A Texas Instruments PCM5122 is used in the DAC{plus} to deliver analogue audio to the phono connectors of the device. It also supports a dedicated headphone amplifier and is powered by the Raspberry Pi through the GPIO header.
 
 ==== Pinouts
 
+.DAC{plus} header pinouts
 [cols="1,12"]
 |===
 | *P1* | Analogue out (0-2V RMS), carries GPIO27, MUTE signal (headphone detect), left and right

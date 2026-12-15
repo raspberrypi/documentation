@@ -46,6 +46,7 @@ Displays the build date and version of the VideoCore firmware.
 
 Returns the throttled state of the system. This is a bit pattern. A bit being set indicates the following meanings:
 
+.Bit meanings for `get_throttled`
 [cols="^,,"]
 |===
 | Bit | Hexadecimal value | Meaning
@@ -92,6 +93,7 @@ On Raspberry Pi 4 family and Raspberry Pi 5 family devices, `measure_temp pmic` 
 
 This returns the current frequency of the specified clock. Accepts the following clock values:
 
+.Clock values for `measure_clock`
 [cols="^,"]
 |===
 | clock | Description
@@ -139,6 +141,7 @@ For example, `vcgencmd measure_clock arm`
 
 Displays the current voltages used by the specific block. Accepts the following block values:
 
+.Block values for `measure_volts`
 [cols="^,"]
 |===
 | block | Description

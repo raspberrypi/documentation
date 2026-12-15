@@ -2,4 +2,4 @@
 
 Mechanical drawing of the Raspberry Pi Build HAT. 
 
-image::images/mech-build-hat.png[width="80%"]
+image::images/mech-build-hat.png[alt="Mechanical drawing of the Build HAT: 65 mm × 56.5 mm board with 2.75 mm mounting holes 3.5 mm from the edges",width="80%"]

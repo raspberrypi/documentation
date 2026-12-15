@@ -18,6 +18,7 @@ Various clocks (for example, Arm, Core, V3D, ISP, H264, HEVC) inside the SoC are
 
 Due to possible system stability problems involved with running an undervoltage, especially when using undervoltaged fixed clock peripherals (eg. PCIe), three DVFS modes are available and can be configured in xref:config_txt.adoc#what-is-config-txt[`/boot/firmware/config.txt`] with the below properties. Most systems should use `dvfs=3`, headless systems might benefit from a small power reduction with `dvfs=1` at the risk of PCIe stability issues.
 
+.DVFS modes
 [cols="1m,3"]
 |===
 | property=value | Description
@@ -100,7 +101,8 @@ At boot the fan is turned on, and the tachometer input is checked to see if the 
 
 The Raspberry Pi 5 fan connector is a 1 mm pitch JST-SH socket containing the following four pins:
 
-[cols="1,2,2",width="50"%"]
+.Raspberry Pi 5 fan connector pinout
+[cols="1,2,2",width="50%"]
 |===
 | Pin | Function | Wire colour
 

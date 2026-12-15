@@ -7,4 +7,4 @@ Schematics and mechanical drawing of the Debug Probe are available:
 
 The test point (TP) shown on the schematics are located as shown in the diagram below.
 
-image::images/debug-probe-tps.jpg[width="70%"]
+image::images/debug-probe-tps.jpg[alt="Debug Probe board layout showing component positions and test points TP1 to TP27",width="70%"]

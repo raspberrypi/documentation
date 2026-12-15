@@ -2,7 +2,7 @@
 == Raspberry Pi 5
 
 .Raspberry Pi 5
-image::images/rpi5.jpg[width="80%"]
+image::images/rpi5.jpg[alt="Raspberry Pi 5 single-board computer",width="80%"]
 
 https://www.raspberrypi.com/products/raspberry-pi-5/[Raspberry Pi 5] is the fifth-generation classic SBC from Raspberry Pi. It delivers improvements in CPU performance, graphics capability, memory bandwidth, I/O throughput, and power management compared to previous models. The board introduces a new architecture that separates I/O management from the main processor, enabling faster peripheral connectivity and improved overall system performance, listed below.
 
@@ -71,7 +71,7 @@ A Raspberry Pi 5 includes the following on-board components:
 
 A Raspberry Pi 5 includes the following ports:
 
-.Table 4. List of Raspberry Pi 5 ports
+.List of Raspberry Pi 5 ports
 [cols="1,3"]
 |===
 | Port type | Description
@@ -120,7 +120,7 @@ A Raspberry Pi 5 includes the following ports:
 == Raspberry Pi 4 Model B
 
 .Raspberry Pi 4B
-image::images/rpi4b.jpg[width="80%"]
+image::images/rpi4b.jpg[alt="Raspberry Pi 4 Model B single-board computer",width="80%"]
 
 https://www.raspberrypi.com/products/raspberry-pi-4-model-b/[Raspberry Pi 4B] is the fourth-generation classic SBC from Raspberry Pi. It delivers improvements in processor performance, memory capacity, networking, and multimedia capabilities compared to previous models. The board features a more powerful quad-core processor, support for dual-display output at up to 4K resolution, and faster connectivity through Gigabit Ethernet, USB 3.0, and dual-band wireless networking, listed below.
 
@@ -224,7 +224,7 @@ A Raspberry Pi 4B includes the following ports:
 == Raspberry Pi 3 Models A+ and B+
 
 .Raspberry Pi 3A+ (left) and 3B+ (right)
-image::images/rpi3aplusand3bplus.jpg[width="100%"]
+image::images/rpi3aplusand3bplus.jpg[alt="Raspberry Pi 3 Model A+ and Raspberry Pi 3 Model B+ side by side",width="100%"]
 
 Both Raspberry Pi 3A+ and 3B+ offer a hardware upgrade over the original Raspberry Pi 3B, with a faster SoC, an integrated metal heat spreader for improved thermal performance, and upgraded wireless connectivity.
 
@@ -330,7 +330,7 @@ Raspberry Pi 3A+ and 3B+ include the following ports:
 == Raspberry Pi 3 Model B
 
 .Raspberry Pi 3B
-image::images/rpi3b.jpg[width="80%"]
+image::images/rpi3b.jpg[alt="Raspberry Pi 3 Model B single-board computer",width="80%"]
 
 https://www.raspberrypi.com/products/raspberry-pi-3-model-b/[Raspberry Pi 3B] is the third-generation classic SBC from Raspberry Pi. It introduces a performance upgrade, increase in memory, and built-in wireless connectivity. It's also the first Raspberry Pi model to feature a 64-bit CPU, based on the quad-core Arm Cortex-A53 processor. Its dimensions are approximately 85 mm × 56 mm. For more detailed measurements, see the mechanical drawings:
 
@@ -419,7 +419,7 @@ A Raspberry Pi 3B includes the following ports:
 == Raspberry Pi 2 Model B
 
 .Raspberry Pi 2B
-image::images/rpi2b.jpg[width="80%"]
+image::images/rpi2b.jpg[alt="Raspberry Pi 2 Model B single-board computer",width="80%"]
 
 https://www.raspberrypi.com/products/raspberry-pi-2-model-b/[Raspberry Pi 2B] is the second-generation classic SBC from Raspberry Pi. It introduces a performance upgrade and increase in memory, shifting from a single-core processor to a quad-core processor and 1 GB of RAM while retaining the same form factor and connectivity options as Raspberry Pi B+. Its dimensions are 85 mm × 56 mm. For an engineering diagram of the electrical circuits, components, and pin connections, see the https://pip.raspberrypi.com/documents/RP-008327-DS[schematic drawings for Raspberry Pi 2B].
 
@@ -499,7 +499,7 @@ A Raspberry Pi 2B includes the following ports:
 == Raspberry Pi Model A+ and B+
 
 .Raspberry Pi A+ (left) and B+ (right)
-image::images/rpiaplusandbplus.jpg[width="100%"]
+image::images/rpiaplusandbplus.jpg[alt="Raspberry Pi Model A+ and Raspberry Pi Model B+ side by side",width="100%"]
 
 NOTE: Raspberry Pi A+ and B+ are sometimes referred to as Raspberry Pi 1 A+ and 1 B+ when distinguishing them from later, numbered Raspberry Pi SBCs.
 
@@ -606,7 +606,7 @@ A Raspberry Pi A+ and B+ include the following ports:
 == Raspberry Pi Model A and B
 
 .Raspberry Pi A (left) and B (right)
-image::images/rpiaandb.jpg[width="100%"]
+image::images/rpiaandb.jpg[alt="Raspberry Pi Model A and Raspberry Pi Model B side by side",width="100%"]
 
 NOTE: Raspberry Pi A and B are sometimes referred to as Raspberry Pi 1A and 1B when distinguishing them from later, numbered Raspberry Pi SBCs.
 

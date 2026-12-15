@@ -1,7 +1,7 @@
 == About
 
 .A 512 GB Raspberry Pi SSD Kit
-image::images/ssd-kit.png[width="80%"]
+image::images/ssd-kit.png[alt="512 GB Raspberry Pi SSD Kit: Raspberry Pi SSD on an M.2 HAT+ fitted to a Raspberry Pi 5",width="80%"]
 
 The Raspberry Pi SSD Kit bundles a xref:../accessories/m2-hat-plus.adoc[Raspberry Pi M.2 HAT+] with a xref:../accessories/ssds.adoc[Raspberry Pi SSD].
 

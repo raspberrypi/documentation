@@ -10,11 +10,12 @@ video::images/fitting-build-hat.webm[width="80%"]
 
 If you want to access the GPIO pins of the Raspberry Pi, you can add an optional tall header and use 15 mm spacers.
 
-image::images/tall-headers.jpg[width="80%"]
+image::images/tall-headers.jpg[alt="Build HAT on a tall header, with jumper wires from the protruding GPIO pins to a breadboard and LED",width="80%"]
 
 The following pins are used by the Build HAT itself; don't connect anything to them.
 
 [[table_passive_ids]]
+.GPIO pins used by Build HAT
 [cols="^1,^1,^1", width="75%", options="header"]
 |===
 | GPIO| Use | Status
@@ -39,23 +40,23 @@ image::images/setting-up.png["The Interfaces tab. SSH, VNC, and Serial Port are 
 
 If you are running your Raspberry Pi headless and using `raspi-config`, select "Interface Options" from the first menu.
 
-image::images/raspi-config-1.png[width="70%"]
+image::images/raspi-config-1.png[alt="Main menu of raspi-config with Interface Options selected",width="70%"]
 
 Then "P6 Serial Port".
 
-image::images/raspi-config-2.png[width="70%"]
+image::images/raspi-config-2.png[alt="Interface Options menu in raspi-config with Serial Port selected",width="70%"]
 
 Disable the serial console:
 
-image::images/raspi-config-3.png[width="70%"]
+image::images/raspi-config-3.png[alt="Prompt in raspi-config about a login shell over serial, with No selected",width="70%"]
 
 And enable the serial port hardware.
 
-image::images/raspi-config-4.png[width="70%"]
+image::images/raspi-config-4.png[alt="Prompt in raspi-config asking whether to enable the serial port hardware, with Yes selected",width="70%"]
 
 The final settings look like this.
 
-image::images/raspi-config-5.png[width="70%"]
+image::images/raspi-config-5.png[alt="Confirmation in raspi-config: serial login shell disabled and serial interface enabled",width="70%"]
 
 You will need to reboot at this point if you have made any changes.
 

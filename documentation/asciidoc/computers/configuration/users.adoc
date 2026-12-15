@@ -18,6 +18,7 @@ This section covers how to manage users and passwords on your Raspberry Pi, incl
 
 This is a short list of some of the commands referenced by the procedures in this section.
 
+.Commands for common user management tasks
 [cols="1,2",%autowidth]
 |===
 |Function |Command

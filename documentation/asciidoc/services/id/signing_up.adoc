@@ -7,14 +7,14 @@ In a browser, navigate to https://id.raspberrypi.com[id.raspberrypi.com].
 
 Enter an email and password. Click the **Sign up** button to create your account.
 
-image::images/create_account_identity.png[width="80%"]
+image::images/create_account_identity.png[alt="Raspberry Pi ID sign-up form with email, password, and confirm password fields",width="80%"]
 
 After you create an account, you receive a verification email.
 
-image::images/verify_identity.png[width="80%"]
+image::images/verify_identity.png[alt="Verification email with a 'Verify email' button, alongside the Raspberry Pi ID page asking you to verify your email",width="80%"]
 
 Click the **Verify email** button in the email to verify your email address and complete account creation.
 
-image::images/signed_in_identity.png[width="80%"]
+image::images/signed_in_identity.png[alt="Raspberry Pi ID profile page confirming the email address is verified and the account is signed in",width="80%"]
 
 After creating a Raspberry Pi ID, you can log in to Raspberry Pi services using the **Sign in with Raspberry Pi ID** button.

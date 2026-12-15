@@ -21,6 +21,7 @@ NOTE: All Raspberry Pi computers report `BCM2835`, even those with BCM2836, BCM2
 
 The first set of Raspberry Pi models were given sequential hex revision codes from `0002` to `0015`:
 
+.Old-style revision codes
 |===
 | Code | Model | Revision | RAM | Manufacturer
 
@@ -135,6 +136,7 @@ With the launch of the Raspberry Pi 2, new-style revision codes were introduced.
 NOQuuuWuFMMMCCCCPPPPTTTTTTTTRRRR
 ----
 
+.Bit fields in new-style revision codes
 |===
 | Part | Represents | Options
 
@@ -384,6 +386,7 @@ NOTE: This list isn't exhaustive; there might be codes in use that aren't in thi
 
 // This table is now sorted by Type (from table above), then Revision, then RAM, and finally Code. This is the most likely order-of-manufacture, which means we'll normally just add new revision-codes to the very bottom of the table, without having to worry about re-ordering entries.
 
+.New-style revision codes in use
 |===
 | Code | Model | Revision | RAM | Manufacturer
 
@@ -851,6 +854,7 @@ This outputs two null-separated string values, each containing a comma-separated
 
 Raspberry Pi models have the following device tree values:
 
+.Device tree make and model values by Raspberry Pi model
 |===
 | Device Name                   | Make            | Model                       | CPU Make   | CPU
 

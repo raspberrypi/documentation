@@ -72,6 +72,7 @@ Device tree blob files contain the hardware definitions of the various models of
 
 Various xref:linux_kernel.adoc#kernel[kernel] image files that correspond to Raspberry Pi models:
 
+.Kernel image files by processor and Raspberry Pi model
 |===
 | Filename | Processor | Raspberry Pi model | Notes
 
@@ -1067,6 +1068,7 @@ Raspberry Pi 5 only.
 
 `power_reset`:: Raspberry Pi 5 only. A bit field indicating the reason why the PMIC was reset.
 
+.Bits in the `power_reset` property
 |===
 | Bit | Reason
 
@@ -1104,6 +1106,7 @@ The following properties are specific to the BCM2711 and BCM2712 SPI EEPROM boot
 
 `capabilities`:: This bit-field describes the features supported by the current bootloader. You can use this field to check whether a feature (for example, USB boot) is supported before enabling it in the bootloader EEPROM config.
 
+.Bits in the bootloader `capabilities` property
 |===
 | Bit | Feature
 
@@ -1136,6 +1139,7 @@ The following properties are specific to the BCM2711 and BCM2712 SPI EEPROM boot
 
 `signed`:: If Secure Boot is enabled, this bit-field will be non-zero. The individual bits indicate the current Secure Boot configuration.
 
+.Bits in the secure boot `signed` property
 |===
 | Bit | Description
 

@@ -4,7 +4,7 @@ Raspberry Pi Smart Display Module is an adapter board for Raspberry Pi Compute M
 For more information, see the https://www.raspberrypi.com/products/smart-display-module[product page].
 
 .The Raspberry Pi Smart Display Module
-image::images/smart-display-module-hero.png[width="80%"]
+image::images/smart-display-module-hero.png[alt="Raspberry Pi Smart Display Module with a Compute Module 5 and heatsink fitted",width="80%"]
 
 If you purchase your Raspberry Pi Smart Display Module from Sharp, it comes with a configured CM5 already installed in the module. For more information, see https://business.sharpusa.com/computing[the Sharp website].
 
@@ -52,6 +52,7 @@ The Smart Display Module connects directly to a Raspberry Pi Compute Module 5. I
 
 The Intel SDM edge connector transmits the following interfaces or signals from the CM5 to the host display:
 
+.Compute Module 5 interfaces and their Intel SDM equivalents
 [cols="2,2", options="header"]
 |===
 |CM5 interface |Intel SDM interface
@@ -117,6 +118,7 @@ image::images/wlan-header.jpg[alt="Pin layout for the top four pairs of pins", w
 .Pinout for the bottom four pairs of pins
 image::images/fan-header.jpg[alt="Pin layout for the bottom four pairs of pins", width="45%"]
 
+.Smart Display Module header pin functions
 [cols="1,1,3", options="header"]
 |===
 |Label |CM5 pin name |Description

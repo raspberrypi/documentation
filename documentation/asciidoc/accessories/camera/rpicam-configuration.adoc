@@ -8,6 +8,7 @@ Most use cases work automatically with no need to alter the camera configuration
 
 Raspberry Pi OS recognises the following overlays in `/boot/firmware/config.txt`.
 
+.Camera overlays for `config.txt`
 |===
 | Camera Module | In `/boot/firmware/config.txt`
 

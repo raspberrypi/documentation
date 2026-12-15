@@ -15,7 +15,7 @@ Raspberry Pi Codec Zero is a Raspberry Pi Zero-sized audio HAT. It delivers bi-d
 * Five-band EQ
 * Mono line-out/mini speaker driver: 1.2 W at 5 V, THD < 10%, R = 8 Ω
 
-image::images/Codec_Zero_Board_Diagram.jpg[width="80%"]
+image::images/Codec_Zero_Board_Diagram.jpg[alt="Labelled Codec Zero board: AUX in and out, MEMS and electret microphones, speaker terminals, button, and LEDs",width="80%"]
 
 The Codec Zero includes an EEPROM which can be used for auto-configuration of the Linux environment if necessary. It has an integrated MEMS microphone, and can be used with stereo microphone input through a 3.5 mm socket and a mono speaker (1.2W/8Ω).
 
@@ -23,11 +23,12 @@ In addition to the green (GPIO23) and red (GPIO24) LEDs, a tactile programmable 
 
 ==== Pinouts
 
+.Codec Zero header pinouts
 [cols="1,12"]
 |===
 | *P1/2* | Support external PHONO/RCA sockets if needed. P1: AUX IN, P2: AUX OUT.
 | *P1* | Pin 1 is square.
 |===
-image::images/CODEC_ZERO_ZOOMED_IN_DIAGRAM.jpg[width="50%"]
+image::images/CODEC_ZERO_ZOOMED_IN_DIAGRAM.jpg[alt="Close-up of the Codec Zero AUX IN pads, labelled left, ground, right, ground",width="50%"]
 
 Codec Zero is an ideal design starting point for small-scale projects such as walkie-talkies, smart doorbells, vintage radio hacks, or smart speakers.

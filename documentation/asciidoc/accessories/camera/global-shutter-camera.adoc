@@ -165,6 +165,7 @@ NOTE: While the HQ Camera is available in both C/CS- and M12-mount versions, the
 
 We recommend two lenses, a 6 mm wide-angle lens and a 16 mm telephoto lens manufactured by CGL Electronics Co. Ltd. These lenses are available from your nearest https://www.raspberrypi.com/products/raspberry-pi-high-quality-camera/[Authorised Reseller].
 
+.Recommended C/CS-mount lenses for the Global Shutter Camera
 [cols="1,1,1,1"]
 |===
 2+| | 16 mm telephoto | 6 mm wide-angle

@@ -282,6 +282,7 @@ See the https://www.winbond.com/resource-files/w25x40cl_f%2020140325.pdf[Winbond
 
 `eeprom_write_protect` settings in `config.txt` for `recovery.bin`.
 
+.Values of `eeprom_write_protect` for `recovery.bin`
 |===
 | Value | Description
 

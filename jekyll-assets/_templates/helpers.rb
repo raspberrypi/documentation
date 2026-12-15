@@ -1,7 +1,15 @@
 require 'net/http'
 require 'json'
+require 'cgi'
 
 module Slim::Helpers
+  # Accessible name for the section anchor link, using the heading as plain text.
+  # Asciidoctor runs Slim with escaping disabled, so escape the value here.
+  def section_anchor_label
+    plain = CGI.unescapeHTML(title.to_s.gsub(/<[^>]+>/, '')).strip
+    CGI.escapeHTML(%(Link to this section: #{plain}))
+  end
+
   def book_link
     case (self.attr 'booktype')
     when 'free'

@@ -19,6 +19,7 @@ When GPIO boot mode is enabled, the Raspberry Pi no longer boots. You must pull 
 
 ==== Raspberry Pi 3B and Compute Module 3
 
+.Boot mode GPIO pins on Raspberry Pi 3B and Compute Module 3
 [cols="^,^,^"]
 |===
 | Bank 1 | Bank 2 | boot type
@@ -48,6 +49,7 @@ USB in the table above selects both USB device boot mode and USB host boot mode.
 
 ==== Later Raspberry Pi 3B (BCM2837B0 with the metal lid), Raspberry Pi 3A+, 3B+ and Compute Module 3+
 
+.Boot mode GPIO pins on later Raspberry Pi 3B, Raspberry Pi 3A+, Raspberry Pi 3B+, and Compute Module 3+
 [cols="^,^,^"]
 |===
 | Bank 1 | Bank 2 | boot type

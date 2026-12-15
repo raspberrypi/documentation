@@ -17,7 +17,7 @@ NOTE: If you use a third-party USB-PD multi-port power supply, plugging an addit
 === Power over Ethernet (PoE) connector
 
 .Raspberry Pi 5 PoE header
-image::images/poe.jpg[alt="The PoE connector,width="70%"]
+image::images/poe.jpg[alt="The PoE connector",width="70%"]
 
 The Ethernet jack on Raspberry Pi 5 is PoE+ capable, supporting the IEEE 802.3at-2009 PoE standard.
 
@@ -27,6 +27,7 @@ All Raspberry Pi models with a PoE-capable Ethernet jack require a HAT to draw p
 
 === Typical power requirements
 
+.Typical power requirements by Raspberry Pi model
 |===
 | Product | Recommended PSU current capacity | Maximum total USB peripheral current draw | Typical bare-board active current consumption
 
@@ -131,6 +132,7 @@ Before connecting peripherals, check their power ratings and choose a power supp
 
 The following table lists typical power requirements for common onboard interfaces and official accessories:
 
+.Typical current draw of on-board interfaces and official accessories
 [cols="1,1"]
 |===
 | Interface or peripheral | Typical current draw
@@ -156,6 +158,7 @@ The following table lists typical power requirements for common onboard interfac
 
 The following table describes the current (in amps) drawn by different Raspberry Pi models across various workloads:
 
+.Current draw in amps by Raspberry Pi model and workload
 |===
 | | | Raspberry Pi 1B+ | Raspberry Pi 2B | Raspberry Pi 3B | Raspberry Pi Zero | Raspberry Pi 4B
 

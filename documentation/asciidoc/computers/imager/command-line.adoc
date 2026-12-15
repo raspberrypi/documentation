@@ -17,6 +17,7 @@ $ rpi-imager --help
 [[command-line-gui]]
 === Graphical interface options
 
+.Raspberry Pi Imager graphical interface options
 [cols="1m,3"]
 |===
 | Option | Description
@@ -66,6 +67,7 @@ WARNING: Command line mode doesn't ask for confirmation before it erases the sto
 
 Command line mode supports the following options:
 
+.Raspberry Pi Imager command line options
 [cols="1m,3"]
 |===
 | Option | Description

@@ -473,6 +473,7 @@ To use it in your own script, see xref:../accessories/ai-camera.adoc#use-the-ai-
 
 `libcamera` returns the following IMX500 controls:
 
+.IMX500 `libcamera` controls
 [%header,cols="a,a"]
 |===
 | Control
@@ -522,6 +523,7 @@ struct CnnInputTensorInfo {
 
 The following table contains a full list of helper functions provided by `IMX500PostProcessingStage`:
 
+.Helper functions in `IMX500PostProcessingStage`
 [%header,cols="a,a"]
 |===
 | Function
@@ -559,6 +561,7 @@ The IMX500 class in Picamera2 provides the following helper functions:
 [[imx500-picamera2-model-helpers]]
 ==== Model and sensor information
 
+.Picamera2 IMX500 model and sensor information helpers
 [%header,cols="a,a"]
 |===
 | Function or property
@@ -581,6 +584,7 @@ The IMX500 class in Picamera2 provides the following helper functions:
 [[imx500-picamera2-tensor-helpers]]
 ==== Output tensors
 
+.Picamera2 IMX500 output tensor helpers
 [%header,cols="a,a"]
 |===
 | Function
@@ -597,6 +601,7 @@ The IMX500 class in Picamera2 provides the following helper functions:
 [[imx500-picamera2-roi-helpers]]
 ==== Region of interest
 
+.Picamera2 IMX500 region of interest helpers
 [%header,cols="a,a"]
 |===
 | Function
@@ -616,6 +621,7 @@ The IMX500 class in Picamera2 provides the following helper functions:
 [[imx500-picamera2-coordinate-helpers]]
 ==== Coordinate conversion
 
+.Picamera2 IMX500 coordinate conversion helpers
 [%header,cols="a,a"]
 |===
 | Function
@@ -631,6 +637,7 @@ There are a number of scaling, cropping, and translation operations occurring fr
 [[imx500-picamera2-diagnostic-helpers]]
 ==== Diagnostics
 
+.Picamera2 IMX500 diagnostic helpers
 [%header,cols="a,a"]
 |===
 | Function
@@ -649,6 +656,7 @@ There are a number of scaling, cropping, and translation operations occurring fr
 
 The following table maps the helper functions in the `rpicam-apps` `IMX500PostProcessingStage` base class to their equivalents in the Picamera2 IMX500 class:
 
+.Equivalent `rpicam-apps` and Picamera2 IMX500 helpers
 [%header,cols="a,a,a"]
 |===
 | Purpose

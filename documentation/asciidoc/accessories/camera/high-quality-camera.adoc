@@ -30,6 +30,7 @@ The following lenses are recommended for use with our HQ Camera.
 
 We recommend two lenses, a 6 mm wide-angle lens and a 16 mm telephoto lens manufactured by CGL Electronics Co. Ltd. These lenses are available from your nearest https://www.raspberrypi.com/products/raspberry-pi-high-quality-camera/[Authorised Reseller].
 
+.Specifications of the recommended C/CS lenses
 [cols="1,1,1,1"]
 |===
 2+| | 16 mm telephoto | 6 mm wide-angle
@@ -46,10 +47,11 @@ We recommend two lenses, a 6 mm wide-angle lens and a 16 mm telephoto lens manuf
 
 === M12 lenses
 
-image::images/m12-lens.jpg[]
+image::images/m12-lens.jpg[alt="Three M12 lenses: an 8 mm lens, a 25 mm lens, and a wide-angle fisheye lens"]
 
 We recommend three lenses manufactured by https://www.gaojiaoptotech.com/[Gaojia Optotech]. These lenses are available from your nearest https://www.raspberrypi.com/products/raspberry-pi-high-quality-camera/[Authorised Reseller].
 
+.Specifications of the recommended M12 lenses
 [cols="1,1,1,1,1"]
 |===
 2+| | 8 mm | 25 mm | Fisheye

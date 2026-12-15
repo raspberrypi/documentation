@@ -81,6 +81,7 @@ This stage applies a smoothing filter to the fully-processed input images to gen
 
 You can configure this stage with the following parameters:
 
+.Parameters for `hdr`
 [cols="1,3a"]
 |===
 | `num_frames`
@@ -197,6 +198,7 @@ This stage has no dependencies on third-party libraries.
 
 You can configure this stage with the following parameters, passing dimensions as a proportion of the low-resolution image size between 0 and 1:
 
+.Parameters for `motion_detect`
 [cols="1,3"]
 |===
 | `roi_x` | x-offset of the region of interest for the comparison (proportion between 0 and 1)

@@ -83,6 +83,7 @@ $ cvlc --play-and-exit -A alsa --alsa-audio-device <alsa-device> computer-startu
 
 Replace the `<alsa-device>` placeholder with one of the following options:
 
+.ALSA devices for audio output
 |===
 | ALSA device | Description
 
@@ -122,6 +123,7 @@ $ cvlc --play-and-exit --drm-vout-display <drm-device> big-buck-bunny-1080p.mp4
 +
 . Replace the `<drm-device>` placeholder with one of the following options:
 +
+.Direct Rendering Manager (DRM) devices for video output
 |===
 | DRM device | Description
 +

@@ -17,6 +17,7 @@ On legacy kernels, the memory allocated to the GPU is used for display, 3D, code
 
 The recommended maximum values are as follows:
 
+.Recommended maximum `gpu_mem` values by total RAM
 |===
 | total RAM | `gpu_mem` recommended maximum
 

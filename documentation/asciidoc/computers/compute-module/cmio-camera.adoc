@@ -74,6 +74,7 @@ dtparam=cam1_reg
 
 . Add the appropriate directive to `/boot/firmware/config.txt` to manually configure the driver for your camera model:
 +
+.Camera driver directives for CAM1
 [%header,cols="1,1"]
 |===
 | Camera model
@@ -143,6 +144,7 @@ dtparam=cam0_reg
 
 . Add the appropriate directive to `/boot/firmware/config.txt` to manually configure the driver for your camera model:
 +
+.Camera driver directives for CAM0
 [%header,cols="1,1"]
 |===
 | Camera model
@@ -223,6 +225,7 @@ Camera drivers get their configuration from the device tree. The camera overlays
 
 The following table lists the GPIO pins that each Compute Module IO board uses for camera I2C:
 
+.Camera I2C GPIO pins by IO board
 [%header,cols="2,2,2"]
 |===
 | IO board
@@ -255,6 +258,7 @@ CM5 doesn't need this overlay, because each **CAM/DISP** connector has its own I
 
 Custom carrier boards for CM1, CM3, CM3+, CM4S, CM4, and CM5 might use other pin assignments. Check the documentation for your board and use the following overrides depending on your layout:
 
+.I2C pin overrides for custom carrier boards
 [%header,cols="1,1"]
 |===
 | Swap

@@ -70,6 +70,7 @@ The `cec_osd_name` command sets the initial CEC name of the device. The default 
 
 The `hdmi_pixel_encoding` command forces the pixel encoding mode. By default, it will use the mode requested from the EDID, so you shouldn't need to change it.
 
+.Values for `hdmi_pixel_encoding`
 |===
 | hdmi_pixel_encoding | result
 
@@ -99,6 +100,7 @@ The `hdmi_blanking` command controls what happens when the operating system asks
 
 NOTE: On Raspberry Pi 4, setting `hdmi_blanking=1` will not cause the HDMI output to be switched off, since this feature has not yet been implemented. This feature can cause issues when using applications which don't use the framebuffer, such as `omxplayer`.
 
+.Values for `hdmi_blanking`
 |===
 | hdmi_blanking | result
 
@@ -113,6 +115,7 @@ NOTE: On Raspberry Pi 4, setting `hdmi_blanking=1` will not cause the HDMI outpu
 
 The `hdmi_drive` command allows you to choose between HDMI and DVI output modes.
 
+.Values for `hdmi_drive`
 |===
 | hdmi_drive | result
 
@@ -137,6 +140,7 @@ This option is ignored on Raspberry Pi 4.
 
 The `hdmi_group` command defines the HDMI output group to be either CEA (Consumer Electronics Association, the standard typically used by TVs) or DMT (Display Monitor Timings, the standard typically used by monitors). This setting should be used in conjunction with `hdmi_mode`.
 
+.Values for `hdmi_group`
 |===
 | hdmi_group | result
 
@@ -158,6 +162,7 @@ NOTE: Not all modes are available on all models.
 
 These values are valid if `hdmi_group=1` (CEA):
 
+.CEA values for `hdmi_mode` (`hdmi_group=1`)
 [cols=",,,^,"]
 |===
 | hdmi_mode | Resolution | Frequency | Screen aspect | Notes
@@ -812,6 +817,7 @@ Pixel doubling and quadrupling indicates a higher clock rate, with each pixel re
 
 These values are valid if `hdmi_group=2` (DMT):
 
+.DMT values for `hdmi_mode` (`hdmi_group=2`)
 [cols=",,,^,"]
 |===
 | hdmi_mode | Resolution | Frequency | Screen Aspect | Notes
@@ -1369,6 +1375,7 @@ hdmi_timings=<h_active_pixels> <h_sync_polarity> <h_front_porch> <h_sync_pulse> 
 
 The aspect ratio can be set to one of eight values. Choose a value representing the aspect ratio most similar to your screen from the following:
 
+.Aspect ratio values for `hdmi_timings`
 [cols="1,2,1"]
 |===
 |Aspect Ratio |Name |Value
@@ -1444,6 +1451,7 @@ If your monitor requires a mode that is not in one of the tables above, then it'
 hdmi_cvt=<width> <height> <framerate> <aspect> <margins> <interlace> <rb>
 ----
 
+.Parameters for `hdmi_cvt`
 |===
 | Value | Default | Description
 
@@ -1495,6 +1503,7 @@ This might not work if your monitor doesn't support standard CVT timings.
 
 The `sdtv_mode` command defines the TV standard used for composite video output:
 
+.Values for `sdtv_mode`
 |===
 | sdtv_mode | result
 
@@ -1521,6 +1530,7 @@ The `sdtv_mode` command defines the TV standard used for composite video output:
 
 The `sdtv_aspect` command defines the aspect ratio for composite video output. The default value is `1`.
 
+.Values for `sdtv_aspect`
 |===
 | sdtv_aspect | result
 
@@ -1598,6 +1608,7 @@ dpi_timings=<h_active_pixels> <h_sync_polarity> <h_front_porch> <h_sync_pulse> <
 
 The aspect ratio can be set to one of eight values. Choose a value representing the aspect ratio most similar to your screen from the following:
 
+.Aspect ratio values for `dpi_timings`
 [cols="1,2,1"]
 |===
 |Aspect ratio |Name |Value
@@ -1697,6 +1708,7 @@ Specifies the maximum dimensions of the internal frame buffer.
 
 Use `framebuffer_depth` to specify the console framebuffer depth in bits per pixel. The default value is `16`.
 
+.Values for `framebuffer_depth`
 |===
 | framebuffer_depth | result | notes
 
@@ -1727,6 +1739,7 @@ In a system with multiple displays, using the legacy (pre-KMS) graphics driver, 
 
 The options that can be set are:
 
+.Display IDs for `framebuffer_priority`
 |===
 | Display | ID
 
@@ -1762,6 +1775,7 @@ The `test_mode` command displays a test image and sound during boot (over the co
 
 Use `display_hdmi_rotate` to rotate or flip the HDMI display orientation. The default value is `0`.
 
+.Values for `display_hdmi_rotate`
 |===
 | display_hdmi_rotate | result
 

@@ -1,7 +1,7 @@
 == About
 
 .A 512 GB Raspberry Pi SSD
-image::images/ssd.png[width="80%"]
+image::images/ssd.png[alt="512 GB Raspberry Pi SSD, an M.2 NVMe drive",width="80%"]
 
 SSD quality is a critical factor in determining the overall user experience for a Raspberry Pi.
 Raspberry Pi provides official SSDs that are tested to ensure compatibility with Raspberry Pi models and peripherals.
@@ -24,6 +24,7 @@ Raspberry Pi SSDs use the M.2 2230 form factor.
 
 The following table describes the read and write speeds of Raspberry Pi SSDs using 4 kB of random data:
 
+.Random read and write speeds of Raspberry Pi SSDs
 [cols="1,2,2"]
 |===
 | Size | Read Speed | Write Speed

@@ -5,10 +5,10 @@ AI HATs are add-on boards for Raspberry Pi 5 that come with a built-in AI accele
 AI HATs use the newer Raspberry Pi HAT specification, indicated with a plus sign (*\+*). There are two AI HAT models: *AI HAT+* and *AI HAT+ 2*. For more information, see <<AIHAT-models>>. These AI HATs are available in different performance variants, measured in tera-operations per second (TOPS) of inference performance. AI HAT+ is available in a *13 TOPS* or a *26 TOPS* variant; AI HAT+ 2 is available in a single *40 TOPS* variant. For more information, see <<AIHAT-TOPS>>.
 
 .The 26 tera-operations per second (TOPS) Raspberry Pi AI HAT+
-image::images/ai-hat-plus-hero.jpg[width="50%"]
+image::images/ai-hat-plus-hero.jpg[alt="26 TOPS AI HAT+ mounted on Raspberry Pi 5 with spacers and the PCIe ribbon cable connected",width="50%"]
 
 .The 40 tera-operations per second (TOPS) Raspberry Pi AI HAT+ 2
-image::images/ai-hat-plus-2-hero.jpg[width="50%"]
+image::images/ai-hat-plus-2-hero.jpg[alt="AI HAT+ 2 mounted on Raspberry Pi 5, showing the Hailo NPU and memory chip",width="50%"]
 
 [[explanation]]
 == How it works
@@ -28,6 +28,7 @@ The following table lists the main capability differences between AI HAT+ and AI
 
 NOTE: The *AI Kit* has the same specifications as the Hailo-8L variant of AI HAT+ and is functionally equivalent. However, the AI Kit is no longer in production and we recommend using one of the AI HATs described in this page.
 
+.Capability differences between AI HAT+ and AI HAT+ 2
 [cols="1,2,2", options="header"]
 |===
 | Feature | AI HAT+ | AI HAT+ 2
@@ -72,19 +73,19 @@ The following images depict the physical dimensions of AI HAT+, AI HAT+ 2, and t
 The following image depicts the approximate physical dimensions of an AI HAT+ in millimetres (mm). AI HAT+ is approximately 66 mm × 56.5 mm. The Hailo NPU has a metal casing around it, making it approximately 17 mm × 17 mm.
 
 .Mechanical diagram of AI HAT+; all measurements are approximate and in millimetres
-image::images/aihat-plus-mechanical.png[width="60%"]
+image::images/aihat-plus-mechanical.png[alt="Mechanical drawing of AI HAT+: 65 mm × 56.5 mm board with a 17 mm × 17 mm NPU",width="60%"]
 
 === AI HAT+ 2 and heatsink specifications
 
 The following image depicts the approximate physical dimensions of an AI HAT+ 2 in millimetres (mm). AI HAT+ is approximately 66 mm × 56.5 mm. The Hailo NPU is approximately 15 mm × 15 mm and the SDRAM is approximately 14.5 mm × 10 mm.
 
 .Mechanical diagram of AI HAT+ 2; all measurements are approximate and in millimetres
-image::images/aihat-plus-2-mechanical.png[width="60%"]
+image::images/aihat-plus-2-mechanical.png[alt="Mechanical drawing of AI HAT+ 2: 65 mm × 56.5 mm board with a 15 mm × 15 mm NPU and 10 mm × 14.6 mm memory chip",width="60%"]
 
 The following image depicts the approximate physical dimensions of the heatsink for an AI HAT+ 2 in millimetres (mm). Taking into account both corners with the push-pin holes for attaching the heatsink to an AI HAT+ 2, the heatsink is approximately 42.5 mm × 64 mm. With the push pins, an AI HAT+ 2 is approximately 14 mm high; without the push pins, an AI HAT+ 2 is approximately 3.2 mm high.
 
 .Mechanical diagram of the heatsink for an AI HAT+ 2; all measurements are approximate and in millimetres
-image::images/aihat-plus-2-heatsink-mechanical.png[width="60%"]
+image::images/aihat-plus-2-heatsink-mechanical.png[alt="Mechanical drawing of the AI HAT+ 2 heatsink: 64 mm × 42.5 mm, 3.2 mm high, or 14 mm with push pins",width="60%"]
 
 [[ai-hat-plus-installation]]
 == Hardware assembly
@@ -103,7 +104,7 @@ Both AI HAT+ and AI HAT+ 2 come with the following mounting hardware:
 - A ribbon cable.
 
 .Mounting hardware for an AI HAT
-image::images/ai-hat-plus-installation-02.png[width="60%"]
+image::images/ai-hat-plus-installation-02.png[alt="Exploded view of four spacers, screws, GPIO stacking header, and ribbon cable being fitted to Raspberry Pi 5",width="60%"]
 
 Additionally, you need:
 
@@ -121,7 +122,7 @@ When you have all of the required hardware, complete the following steps.
 We recommend that you mount an Active Cooler to your Raspberry Pi 5. If you want to skip this step, or if your Raspberry Pi 5 already has an Active Cooler mounted to it, move on to the next step.
 
 --
-image::images/ai-hat-plus-installation-01.png[width="60%"]
+image::images/ai-hat-plus-installation-01.png[alt="Active Cooler fitted to Raspberry Pi 5, with its fan cable plugged into the fan socket",width="60%"]
 --
 
 First, ensure that your Raspberry Pi 5 is disconnected from power. Then:

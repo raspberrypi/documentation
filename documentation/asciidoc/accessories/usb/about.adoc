@@ -13,7 +13,7 @@ When bus-powered, the USB 3 Hub can draw up to 900 mA (4.5 W) of power from its 
 To support high-power peripherals and devices, the USB 3 Hub also includes an optional USB-C power input that can be used to provide external power to the downstream ports if needed.
 
 .The Raspberry Pi USB 3 Hub
-image::images/usb-3-hub-hero.png[width="80%"]
+image::images/usb-3-hub-hero.png[alt="White Raspberry Pi USB 3 Hub with its attached USB Type-A cable",width="80%"]
 
 === USB 3 Hub features
 The Raspberry Pi USB 3 Hub provides USB expansion, with high-speed data transfer, flexible power options, and compatibility with USB 3.0 and USB 2.0 ports. Key specifications related to these features are summarised in the following table.
@@ -41,7 +41,7 @@ The Raspberry Pi USB 3 Hub provides USB expansion, with high-speed data transfer
 The following image depicts the approximate physical dimensions of the Raspberry Pi USB 3 Hub in millimetres (mm). Including the cable and USB-A connector, the total length is approximately 175 mm. The hub itself is approximately 57.4 mm × 52.4 mm × 18 mm.
 
 .Mechanical diagram of the Raspberry Pi USB 3 Hub; all measurements are approximate and in millimetres (mm); the dimensions shown are subject to change and not to be used for production purposes
-image::images/usb-3-hub-physical-specification.png[]
+image::images/usb-3-hub-physical-specification.png[alt="Mechanical drawing of the USB 3 Hub: 175 mm long including cable; hub body 57.4 mm × 52.4 mm × 18 mm"]
 
 [[flashdrive]]
 == Flash Drive
@@ -49,7 +49,7 @@ image::images/usb-3-hub-physical-specification.png[]
 The Raspberry Pi Flash Drive is a USB 3.0 memory stick that provides portable storage for transferring files, creating backups, or running operating systems. The Flash Drive is available in two storage capacities (128 GB or 256 GB) and uses non-volatile flash memory to retain data when disconnected.
 
 .The Raspberry Pi Flash Drive
-image::images/flash-drive-hero.png[width="80%"]
+image::images/flash-drive-hero.png[alt="Silver metal Raspberry Pi Flash Drive with an engraved Raspberry Pi logo",width="80%"]
 
 === Flash Drive features
 
@@ -153,4 +153,4 @@ NOTE: `smartmontools` doesn't assign vendor-unique field names to USB devices be
 The following image depicts the approximate physical dimensions of the Raspberry Pi Flash Drive in millimetres (mm). The Flash Drive is approximately 42 mm × 12.2 mm. At its thickest, the Flash Drive is approximately 6.5 mm high; at its thinnest (the USB end), the Flash Drive is approximately 4.6 mm.
 
 .Mechanical diagram of the Raspberry Pi Flash Drive; all measurements are approximate and in millimetres (mm); the dimensions shown are subject to change and not to be used for production purposes
-image::images/flash-drive-physical-specification.png[width="60%"]
+image::images/flash-drive-physical-specification.png[alt="Mechanical drawing of the Flash Drive: 42 mm × 12.2 mm, 6.5 mm thick at its thickest and 4.6 mm at the USB end",width="60%"]

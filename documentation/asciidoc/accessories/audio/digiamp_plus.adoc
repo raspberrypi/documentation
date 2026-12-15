@@ -19,6 +19,7 @@ DigiAMP{plus} is designed to provide power to the Raspberry Pi and DigiAMP{plus}
 WARNING: Don't apply power to the Raspberry Pi device's own power input when using DigiAMP{plus}.
 
 ==== Pinouts
+.DigiAMP{plus} header pinouts
 [cols="1,12"]
 |===
 | *P5* | Alternative power input for hard wired installations (polarity must be observed).

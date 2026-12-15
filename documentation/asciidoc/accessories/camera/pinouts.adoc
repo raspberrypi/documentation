@@ -25,6 +25,7 @@ The I2C lines (SCL and SDA) are pulled up to 3.3 V on the Raspberry Pi board.
 
 The function and direction of the GPIO lines depend on the specific Camera Module in use. Typically, `CAM_IO0` is used as an active-high power enable. Some products don't include `CAM_IO1`.
 
+.15-pin camera connector pinout
 |===
 | Pin     | Name        | Description                   | Direction and type
 
@@ -58,6 +59,7 @@ The I2C lines (SCL and SDA) are pulled up to 3.3 V on the Raspberry Pi board.
 
 The function and direction of the GPIO lines depend on the specific Camera Module in use. Typically, `CAM_IO0` is used as an active-high power enable. Some products don't include `CAM_IO1`.
 
+.22-pin camera connector pinout
 |===
 | Pin     | Name        | Description                      | Direction and type
 

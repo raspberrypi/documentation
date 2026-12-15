@@ -239,6 +239,7 @@ To connect to the Touch Display:
 . Insert the other end of the FFC into the port chosen in Step 1, then slide the retaining clip back into place.
 . Reference the table below and set the jumpers that correspond to the overlay entry you created in Step 1.
 +
+.Touch Display jumper settings by Compute Module and IO board
 [cols="1,2,2"]
 |===
 |Display |Board |Action
@@ -409,6 +410,7 @@ To modify the Device Tree overlay in the boot configuration:
 
 The `vc4-kms-dsi-7inch` overlay supports the following options:
 
+.Device tree options for `vc4-kms-dsi-7inch`
 [cols="1,2", options="header"]
 
 |===

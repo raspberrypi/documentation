@@ -1,7 +1,7 @@
 == About
 
 .The Raspberry Pi Bumper for Raspberry Pi 5
-image::images/bumper.jpg[width="80%"]
+image::images/bumper.jpg[alt="Raspberry Pi Bumper fitted to a Raspberry Pi, with a Raspberry Pi SD card beside the card slot opening",width="80%"]
 
 The Raspberry Pi Bumper for Raspberry Pi 5 is a snap-on silicone cover that protects
 the bottom and edges of the board. When attached, the mounting holes of the Raspberry Pi remain accessible through the bumper.
@@ -11,7 +11,7 @@ The Bumper is only compatible with Raspberry Pi 5.
 == Assembly instructions
 
 .Assembling the bumper
-image::images/assembly.png[width="80%"]
+image::images/assembly.png[alt="Raspberry Pi 5 being lowered into the Raspberry Pi Bumper",width="80%"]
 
 To attach the Raspberry Pi Bumper to your Raspberry Pi:
 

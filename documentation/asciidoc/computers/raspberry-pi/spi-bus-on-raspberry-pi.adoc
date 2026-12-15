@@ -51,6 +51,7 @@ NOTE: `SPI4` and `SPI7` buses are device-mode only.
 
 ===== SPI0
 
+.SPI0 pins
 [cols="1m,1,1m,1m"]
 |===
 a| SPI function | Header pin a| Broadcom pin name a| Broadcom pin function
@@ -83,6 +84,7 @@ a| SPI function | Header pin a| Broadcom pin name a| Broadcom pin function
 
 ===== SPI0 alternate mapping (Compute Modules only, except CM4)
 
+.SPI0 alternate pin mapping on Compute Modules
 [cols="1m,1m,1m"]
 |===
 a| SPI function a| Broadcom pin name a| Broadcom pin function
@@ -110,6 +112,7 @@ a| SPI function a| Broadcom pin name a| Broadcom pin function
 
 ===== SPI1
 
+.SPI1 pins
 [cols="1m,1,1m,1m"]
 |===
 a| SPI function | Header pin | Broadcom pin name | Broadcom pin function
@@ -147,6 +150,7 @@ a| SPI function | Header pin | Broadcom pin name | Broadcom pin function
 
 ===== SPI2 (Compute Modules only, except CM4)
 
+.SPI2 pins on Compute Modules
 [cols="1m,1m,1m"]
 |===
 a| SPI function a| Broadcom pin name a| Broadcom pin function
@@ -178,6 +182,7 @@ a| SPI function a| Broadcom pin name a| Broadcom pin function
 
 ===== SPI3 (BCM2711 only)
 
+.SPI3 pins on BCM2711
 [cols="1m,1,1m,1m"]
 |===
 a| SPI function | Header pin a| Broadcom pin name a| Broadcom pin function
@@ -210,6 +215,7 @@ a| SPI function | Header pin a| Broadcom pin name a| Broadcom pin function
 
 ===== SPI4 (BCM2711 only)
 
+.SPI4 pins on BCM2711
 [cols="1m,1,1m,1m"]
 |===
 a| SPI function | Header pin a| Broadcom pin name a| Broadcom pin function
@@ -242,6 +248,7 @@ a| SPI function | Header pin a| Broadcom pin name a| Broadcom pin function
 
 ===== SPI5 (BCM2711 only)
 
+.SPI5 pins on BCM2711
 [cols="1m,1,1m,1m"]
 |===
 a| SPI function | Header pin a| Broadcom pin name a| Broadcom pin function
@@ -274,6 +281,7 @@ a| SPI function | Header pin a| Broadcom pin name a| Broadcom pin function
 
 ===== SPI6 (BCM2711 only)
 
+.SPI6 pins on BCM2711
 [cols="1,1,1,1"]
 |===
 | SPI function | Header pin | Broadcom pin name | Broadcom pin function

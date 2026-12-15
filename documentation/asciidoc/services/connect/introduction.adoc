@@ -52,6 +52,7 @@ NOTE: To use Connect, your Raspberry Pi must run Raspberry Pi OS _Bookworm_ or l
 
 === Account types
 
+.Raspberry Pi Connect account types
 [cols="1,2,2,2",options="header"]
 |===
 | Account | Who can access devices | Includes | Cost

@@ -5,7 +5,7 @@ RP2040 is the original Raspberry Pi dual-core microcontroller. It's packaged in 
 RP2040 powers *Raspberry Pi Pico*, *Pico W*, *Pico H*, *Pico WH*, and other third-party RP2040-based microcontroller boards. For more information, see xref:pico-series.adoc[Raspberry Pi Pico] and <<RP2040_boards>>.
 
 .RP2040 microcontroller chip
-image::images/rp2040.jpg[width="75%"]
+image::images/rp2040.jpg[alt="RP2040 microcontroller chip",width="75%"]
 
 === RP2040 naming
 
@@ -17,7 +17,7 @@ Raspberry Pi silicon chips follow a naming convention that starts with *RP* to r
 * *4* refers to the amount of RAM, expressed as a logarithmic factor, which corresponds to 264 kB of on-chip SRAM.
 * *0* refers to the amount of non-volatile storage, expressed as a logarithmic factor (where 0 means that there is no on-board flash memory).
 
-image::images/rp2040_explanation.svg[width=640]
+image::images/rp2040_explanation.svg[alt="RP2040 name breakdown: RP for Raspberry Pi, then number of cores, core type, RAM, and non-volatile storage",width=640]
 
 [[RP2040_features]]
 === RP2040 features
