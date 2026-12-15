@@ -3,6 +3,7 @@
 
 The following table compares the features and capabilities of the Raspberry Pi camera hardware.
 
+.Raspberry Pi camera hardware specifications
 |===
 |  | Camera Module 2 | Camera Module 3 | Camera Module 3 Wide | HQ Camera | AI Camera | GS Camera
 

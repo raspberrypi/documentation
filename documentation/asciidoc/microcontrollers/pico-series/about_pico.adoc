@@ -25,6 +25,7 @@ You can determine which models come with pre-soldered headers and wireless conne
 
 For more information about each of these models, see the following dedicated sections for <<pico1>> and <<pico2>> on this page.
 
+.Chip, memory, and storage for each Pico-series model
 [cols="1,1,1,1", options="header"]
 |===
 |Model|SoC|Memory|Storage
@@ -111,7 +112,7 @@ For more information about these differences, see <<non-wireless_pico>> and <<wi
 
 [[pico1-image]]
 .The four Raspberry Pi Pico variants; from left to right: Raspberry Pi *Pico*, Raspberry Pi *Pico H*, Raspberry Pi *Pico W*, and Raspberry Pi *Pico WH*
-image::images/pico-1s.png[width="75%"]
+image::images/pico-1s.png[alt="Raspberry Pi Pico, Pico H, Pico W, and Pico WH side by side",width="75%"]
 
 [[non-wireless_pico]]
 === Non-wireless Raspberry Pi Pico boards
@@ -273,7 +274,7 @@ For more information about these differences, see <<non-wireless_pico2>> and <<w
 
 [[pico2-image]]
 .The four Raspberry Pi Pico 2 variants; from left to right: Raspberry Pi *Pico 2*, Raspberry Pi *Pico 2 with headers*, Raspberry Pi *Pico 2 W*, and Raspberry Pi *Pico 2 W with headers*
-image::images/pico-2s.png[width="75%"]
+image::images/pico-2s.png[alt="Raspberry Pi Pico 2, Pico 2 with headers, Pico 2 W, and Pico 2 W with headers side by side",width="75%"]
 
 [[non-wireless_pico2]]
 === Non-wireless Raspberry Pi Pico 2 boards
@@ -431,11 +432,11 @@ Raspberry Pi Pico boards provide minimal external circuitry to support the micro
 
 [[non-wireless-pinout-pico]]
 .The pinout and board layout diagram of a non-wireless Raspberry Pi Pico board
-image::images/pico-pinout.svg[]
+image::images/pico-pinout.svg[alt="Raspberry Pi Pico pinout showing the function of each of the 40 pins and the three debug pins"]
 
 [[non-wireless-pinout-pico2]]
 .The pinout and board layout diagram of a non-wireless Raspberry Pi Pico 2 board
-image::images/pico-2-r4-pinout.svg[]
+image::images/pico-2-r4-pinout.svg[alt="Raspberry Pi Pico 2 pinout showing the function of each of the 40 pins and the three debug pins"]
 
 Broadly, a non-wireless Raspberry Pi Pico board is laid out as follows:
 
@@ -453,11 +454,11 @@ Broadly, a non-wireless Raspberry Pi Pico board is laid out as follows:
 
 [[non-wireless-pinout-picow]]
 .The pinout and board layout diagram of a wireless Raspberry Pi Pico board
-image::images/picow-pinout.svg[]
+image::images/picow-pinout.svg[alt="Raspberry Pi Pico W pinout showing the function of each of the 40 pins and the three debug pins"]
 
 [[non-wireless-pinout-pico2w]]
 .The pinout and board layout diagram of a wireless Raspberry Pi Pico 2 board
-image::images/pico2w-pinout.svg[]
+image::images/pico2w-pinout.svg[alt="Raspberry Pi Pico 2 W pinout showing the function of each of the 40 pins and the three debug pins"]
 
 Broadly, a wireless Raspberry Pi Pico board is laid out as follows:
 

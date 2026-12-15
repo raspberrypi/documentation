@@ -4,7 +4,7 @@ The Raspberry Pi RP3A0 is our first System-in-Package (SiP) consisting of a Broa
 
 It is used by the xref:../computers/zero.adoc#zero2w[Raspberry Pi Zero 2 W].
 
-image:images/RP3A0-crosssection.png[width="70%"]
+image:images/RP3A0-crosssection.png[alt="Cross-section of RP3A0: top and bottom dies with interposer and wire bonds in a mould, on a substrate soldered to the PCB",width="70%"]
 
 The RP3A0 is a quad-core 64-bit Arm Cortex A53 CPU clocked at 1 GHz, although with a heatsink or other cooling solution in place, the chip can be potentially overclocked to 1.2 GHz.
 

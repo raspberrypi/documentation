@@ -4,7 +4,7 @@
 
 As an example of what Raspberry Pi Audio Boards can do, let's walk through the creation of a toy chatter box. Its on-board microphone, programmable button and speaker driver make the Codec Zero an ideal choice for this application.
 
-image::images/Chatter_Box.jpg[width="80%"]
+image::images/Chatter_Box.jpg[alt="Finished chatter box: a clear laser-cut case holding a speaker, an illuminated yellow button, and the electronics",width="80%"]
 
 A random pre-recorded five-second audio clip will be played when the button is pressed. After holding for ten seconds, a notifying burp sound will be emitted, after which a new five-second clip will be recorded. Holding the button down for more than 20 seconds will play a second burp sound, and then erase all previous recordings.
 
@@ -12,7 +12,7 @@ A random pre-recorded five-second audio clip will be played when the button is p
 
 For this project, any small passive speaker is probably sufficient. We're using one available https://shop.pimoroni.com/products/3-speaker-4-3w?variant=380549926[here], which handles 5 W of power at 4 Ω. We have also used an illuminated momentary push button, and a laser-cut box to house all the components; but both are entirely optional. This example will work just using the Codec Zero's on-board button, which is pre-wired to GPIO 27. (Alternatively, you can use any momentary push button, such as those available https://shop.pimoroni.com/products/mini-arcade-buttons?variant=40377171274[here].)
 
-image::images/Chatterbox_Labels.png[width="80%"]
+image::images/Chatterbox_Labels.png[alt="Chatter box wiring: speaker on the Codec Zero screw terminals, push button wired to GPIO 27, 3.3 V, and ground",width="80%"]
 
 Use a small flat-head screwdriver to attach your speaker to the screw terminals. For the additional push button, solder the button wires directly to the Codec Zero pads as indicated, using GPIO pin 27 and Ground for the switch, and +3.3V and Ground for the LED, if necessary.
 

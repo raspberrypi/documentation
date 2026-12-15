@@ -149,6 +149,7 @@ while True:
 If a Raspberry Pi device fails to boot or shuts down unexpectedly, the on-board LED often provides a diagnostic signal in the form of a specific flashing pattern. Long flashes always occur before short ones that indicate the exact issue; sometimes there are no long flashes at all. In most cases, the pattern repeats after a two-second pause.
 
 
+.LED warning flash codes
 [cols="1,1,4",options="header"]
 |===
 | Long flashes | Short flashes | Status

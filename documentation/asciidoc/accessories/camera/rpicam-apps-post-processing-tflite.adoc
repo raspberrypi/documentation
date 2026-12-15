@@ -19,6 +19,7 @@ Download: https://storage.googleapis.com/download.tensorflow.org/models/mobilene
 
 You can configure this stage with the following parameters:
 
+.Parameters for `object_classify_tf`
 [cols="1,3"]
 |===
 | `top_n_results` | The number of results to show
@@ -75,6 +76,7 @@ Download: https://github.com/Qengineering/TensorFlow_Lite_Pose_RPi_32-bits[]
 
 You can configure this stage with the following parameters:
 
+.Parameters for `pose_estimation_tf`
 [cols="1,3"]
 |===
 | `refresh_rate` | The number of frames that must elapse between model runs
@@ -86,6 +88,7 @@ Use the separate `plot_pose_cv` stage to draw the detected pose onto the main im
 
 You can configure the `plot_pose_cv` stage with the following parameters:
 
+.Parameters for `plot_pose_cv`
 [cols="1,3"]
 |===
 | `confidence_threshold` | Confidence threshold determining how much to draw; can be less than zero
@@ -126,6 +129,7 @@ Download: https://storage.googleapis.com/download.tensorflow.org/models/tflite/c
 
 You can configure this stage with the following parameters:
 
+.Parameters for `object_detect_tf`
 [cols="1,3"]
 |===
 | `refresh_rate` | The number of frames that must elapse between model runs
@@ -140,6 +144,7 @@ Use the separate `object_detect_draw_cv` stage to draw the detected objects onto
 
 You can configure the `object_detect_draw_cv` stage with the following parameters:
 
+.Parameters for `object_detect_draw_cv`
 [cols="1,3"]
 |===
 | `line_thickness` | Thickness of the bounding box lines
@@ -186,6 +191,7 @@ This stage runs on an image of size 257×257. Because YUV420 images must have ev
 
 You can configure this stage with the following parameters:
 
+.Parameters for `segmentation_tf`
 [cols="1,3"]
 |===
 | `refresh_rate` | The number of frames that must elapse between model runs

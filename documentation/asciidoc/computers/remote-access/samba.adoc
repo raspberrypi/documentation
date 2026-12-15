@@ -90,6 +90,7 @@ $ sudo mount.cifs //IP/share /mnt/point -o user=<uname>,vers=1.0
 
 You might need to try different versions to match up with the server version. Possible values are:
 
+.SMB protocol versions for `mount.cifs`
 |===
 | Version | Description
 

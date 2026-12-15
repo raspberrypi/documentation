@@ -4,6 +4,7 @@ V4L2 drivers provide a standard Linux interface for accessing camera and codec f
 
 === Device nodes when using `libcamera`
 
+.V4L2 device nodes when using `libcamera`
 [cols="1,^3"]
 |===
 | /dev/videoX | Default action

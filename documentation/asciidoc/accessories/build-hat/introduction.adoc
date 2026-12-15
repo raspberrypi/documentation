@@ -5,7 +5,7 @@ The https://raspberrypi.com/products/build-hat[Raspberry Pi Build HAT] is an add
 
 WARNING: The Raspberry Pi Build HAT is not yet supported by Raspberry Pi OS _Trixie_. To use the Build HAT, install or stay on Raspberry Pi OS _Bookworm_ for now.
 
-image::images/build-hat.jpg[width="80%"]
+image::images/build-hat.jpg[alt="Build HAT with four LEGO Technic device ports and a barrel jack power input",width="80%"]
 
 NOTE: A full list of supported devices can be found in the xref:build-hat.adoc#device-compatibility[Device Compatibility] section.
 
@@ -15,7 +15,7 @@ The Build HAT fits all Raspberry Pi computers with a 40-pin GPIO header, includi
 
 The Raspberry Pi Build HAT power supply (PSU), which is https://raspberrypi.com/products/build-hat-power-supply[available separately], is designed to power both the Build HAT and Raspberry Pi computer along with all connected LEGO® Technic™ devices.
 
-image::images/psu.jpg[width="80%"]
+image::images/psu.jpg[alt="Build HAT power supply with barrel connector cable and four interchangeable international plug adapters",width="80%"]
 
 The LEGO® Education SPIKE™ Prime Set 45678 and SPIKE™ Prime Expansion Set 45681, available separately from LEGO® Education resellers, include a collection of useful elements supported by the Build HAT.
 

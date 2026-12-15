@@ -44,6 +44,7 @@ Note also that there is a delay of a few seconds between power being applied and
 
 Setting `enable_jtag_gpio=1` selects Alt4 mode for GPIO pins 22-27, and sets up some internal SoC connections, enabling the JTAG interface for the Arm CPU. It works on all models of Raspberry Pi.
 
+.JTAG pin functions with `enable_jtag_gpio=1`
 |===
 | Pin # | Function
 

@@ -2,7 +2,7 @@
 == Raspberry Pi Zero 2 W (with and without headers)
 
 .Raspberry Pi Zero 2 W without headers (left) and with headers (right)
-image::images/zero2wandwh.jpg[width="100%"]
+image::images/zero2wandwh.jpg[alt="Raspberry Pi Zero 2 W and Raspberry Pi Zero 2 W with headers side by side",width="100%"]
 
 https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/[Raspberry Pi Zero 2 W] comes with an unpopulated GPIO header; Raspberry Pi Zero 2 W with headers comes with a pre-soldered GPIO header. Like <<zerow-wh>>, both models allow you to connect to a network over Wi-Fi.
 
@@ -68,7 +68,7 @@ A Raspberry Pi Zero 2 W (with and without headers) includes the following ports:
 
 === Test pad locations
 
-image::images/zero2-pad-diagram.png[width="70%"]
+image::images/zero2-pad-diagram.png[alt="Underside test pad locations on Raspberry Pi Zero 2 W, labelled with signal names such as 5V, GND, RUN, and SD_CLK",width="70%"]
 
 Raspberry Pi Zero 2 W (with and without headers) has a number of test pad locations used during production of the board, listed in the following table.
 
@@ -107,7 +107,7 @@ Raspberry Pi Zero 2 W (with and without headers) has a number of test pad locati
 == Raspberry Pi Zero W and WH
 
 .Raspberry Pi Zero W (left) and WH (right)
-image::images/zerowandwh.jpg[width="100%"]
+image::images/zerowandwh.jpg[alt="Raspberry Pi Zero W and Raspberry Pi Zero WH side by side",width="100%"]
 
 https://www.raspberrypi.com/products/raspberry-pi-zero-w/[Raspberry Pi Zero W] comes with an unpopulated GPIO header; Raspberry Pi Zero WH comes with a pre-soldered GPIO header. Neither model includes a wired Ethernet port, but you can still connect it to a network over Wi-Fi.
 
@@ -179,7 +179,7 @@ A Raspberry Pi Zero W and WH includes the following ports:
 Raspberry Pi Zero is a more compact version of classic Raspberry Pi models, with fewer connectors and an unpopulated GPIO header.
 
 .Raspberry Pi Zero
-image::images/zero1.jpg[width="80%"]
+image::images/zero1.jpg[alt="Raspberry Pi Zero single-board computer",width="80%"]
 
 The dimensions of a Raspberry Pi Zero are approximately 65 mm × 30 mm. For more detailed measurements, see the https://pip.raspberrypi.com/documents/RP-008365-DS[mechanical drawing for Raspberry Pi Zero]. For an engineering diagram of the electrical circuits, components, and pin connections, see the https://pip.raspberrypi.com/documents/RP-008366-DS[schematic drawings for Raspberry Pi Zero].
 

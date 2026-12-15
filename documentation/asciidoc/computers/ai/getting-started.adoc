@@ -229,6 +229,7 @@ The following `rpicam-apps` demos perform object detection using `rpicam-hello` 
 
 Different demos have different tradeoffs in speed and accuracy. Run the following commands to try each of the demos on your Raspberry Pi 5:
 
+.YOLO object detection demos
 [cols="1,3,3", options="header"]
 |===
 | Model | Command | Post-processing stage

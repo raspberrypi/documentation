@@ -1,6 +1,6 @@
 == About the Debug Probe
 
-image::images/debug-probe.jpg[width="100%"]
+image::images/debug-probe.jpg[alt="Debug Probe board with its case halves, USB cable, and debug cables",width="100%"]
 
 The Raspberry Pi Debug Probe is a USB device that provides both a UART serial port and a standard Arm Serial Wire Debug (SWD) interface. The probe is designed for easy, solderless, plug-and-play debugging. It has the following features:
 
@@ -18,7 +18,7 @@ This makes it easy to use a Raspberry Pi Pico on platforms such as Windows, macO
 
 The probe operates at 3.3V nominal I/O voltage.
 
-image:images/the-probe.png[width="70%"]
+image:images/the-probe.png[alt="Debug Probe with three cables: 3-pin debug to 3-pin debug, 3-pin debug to 0.1-inch header sockets, and 3-pin debug to 0.1-inch header pins",width="70%"]
 
 Included with the Debug Probe is a USB power cable and three debug cables:
 
@@ -38,6 +38,6 @@ WARNING: When the target is powered from a separate power source or computer, en
 
 The Debug Probe has five LEDs, a red LED to indicate power, and four more activity indicator LEDs
 
-image::images/debug-leds.png[width="70%"]
+image::images/debug-leds.png[alt="Debug Probe LEDs: red power LED, UART TX and RX activity LEDs, and DAP running and connected LEDs",width="70%"]
 
 NOTE: OpenOCD switches both DAP LEDs on when the target is connected, and turns them off when it calls `DAP_DISCONNECT`.

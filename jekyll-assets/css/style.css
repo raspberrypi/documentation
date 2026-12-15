@@ -910,7 +910,7 @@ h6 .anchor {
   text-decoration: none;
   width: 1.75ex;
   margin-left: -1.5ex;
-  visibility: hidden;
+  opacity: 0;
   font-size: .8em;
   font-weight: 400;
   padding-top: .05em;
@@ -936,9 +936,15 @@ h2:hover .anchor,
 h3:hover .anchor,
 h4:hover .anchor,
 h5:hover .anchor,
-h6:hover .anchor {
+h6:hover .anchor,
+h1 .anchor:focus-visible,
+h2 .anchor:focus-visible,
+h3 .anchor:focus-visible,
+h4 .anchor:focus-visible,
+h5 .anchor:focus-visible,
+h6 .anchor:focus-visible {
   color: var(--accent);
-  visibility: visible;
+  opacity: 1;
 }
 
 h1 .anchor::before,

@@ -144,6 +144,7 @@ Default value: `"#%frame (%fps fps) exp %exp ag %ag dg %dg"`
 
 Sets the supplied string as the title of the preview window when running in a desktop environment. Supports the following image metadata substitutions:
 
+.Metadata directives for `info-text`
 |===
 | Directive | Substitution
 
@@ -402,6 +403,7 @@ You can edit exposure profiles using tuning files. For more information, see the
 
 Sets the Auto White Balance (AWB) mode. Accepts the following values:
 
+.Modes and colour temperature ranges for `awb`
 |===
 | Mode name | Colour temperature range
 

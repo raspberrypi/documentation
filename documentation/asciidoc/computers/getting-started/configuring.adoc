@@ -148,6 +148,7 @@ You can perform most shutdown options from the command line.
 
 Open a Terminal and then use one of the following commands:
 
+.Shutdown commands
 [cols="2,2", options="header"]
 |===
 | Action | Command

@@ -274,7 +274,7 @@ Although the form factors of Compute Module 4 (CM4) and Compute Module 5 (CM5) a
 At the top of the Compute Module IO (CMIO) Board, use the jumper wire to connect the two `disable eMMC Boot` pins (located on the far left side of the 12-pin header). This puts the Compute Module into RPIBOOT mode, allowing you to provision your custom OS image into the eMMC from your provisioning server instead.
 
 .Jump wire position to put the Compute Module IO Board into RPIBOOT mode
-image::images/cmio-jumpwire.png[width=65%"]
+image::images/cmio-jumpwire.png[alt="Jumper wire linking the two leftmost pins of the 12-pin header at the top of the IO board",width="65%"]
 
 ===== Step 3. Connect your provisioner server to the IO Board.
 
@@ -286,7 +286,7 @@ Use the USB cable to connect your provisioning server to the IO Board. When powe
 As an example, the following diagram shows a correctly connected provisioning setup with a Raspberry Pi 5 (on the left) as the provisioning server connected to a CM4 through a connected CM4IO (on the right). The red wire in the diagram connects the provisioning server to the CMIO Board; the grey wires in the diagram supply power.
 
 .A Raspberry Pi 5 provisioning server (left) connected to a Compute Module 4 (right)
-image::images/connected-cm.png[width="80%"]
+image::images/connected-cm.png[alt="Raspberry Pi 5 connected by USB to a Compute Module 4 on its IO board, with the jumper wire fitted and power connected",width="80%"]
 
 ===== Step 4. Monitor the provisioning process
 

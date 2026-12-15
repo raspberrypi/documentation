@@ -3,6 +3,7 @@
 
 An auth key is a single-use, temporary token that links a device to a Connect account without using the Connect website. Auth keys are useful for devices without a display, and for setting up several devices at once.
 
+.Comparison of personal and organisation auth keys
 [cols="1,2,2",options="header"]
 |===
 | | Personal account | Organisation

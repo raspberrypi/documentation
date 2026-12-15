@@ -5,10 +5,10 @@
 --
 [.left]
 .The Raspberry Pi M.2 HAT+
-image::images/m2-hat-plus.jpg[width="100%"]
+image::images/m2-hat-plus.jpg[alt="M.2 HAT+ mounted on Raspberry Pi 5 with spacers and the PCIe ribbon cable connected",width="100%"]
 [.left]
 .The Raspberry Pi M.2 HAT+ Compact in the Raspberry Pi Case
-image::images/m2-hat-plus-compact-with-case.jpg[width="100%"]
+image::images/m2-hat-plus-compact-with-case.jpg[alt="M.2 HAT+ Compact with an M.2 SSD fitted, installed above Raspberry Pi 5 inside the Raspberry Pi Case",width="100%"]
 --
 
 The Raspberry Pi M.2 HAT+ M Key and M.2 HAT+ Compact M Key enable you to connect M.2 peripherals such as NVMe drives and other PCIe accessories to Raspberry Pi 5's PCIe interface.
@@ -54,37 +54,18 @@ To use the M.2 HAT+ or M.2 HAT+ Compact, you also need:
 [[m2-hat-plus-installation]]
 == Prepare your Raspberry Pi
 
-. Ensure that your Raspberry Pi runs the latest software. Run the following command to update:
+. Ensure that your Raspberry Pi software and firmware are up to date. Run the following commands to update Raspberry Pi OS and the bootloader, then reboot:
 +
 [source,console]
 ----
 $ sudo apt update && sudo apt full-upgrade
-----
-
-. xref:../computers/raspberry-pi.adoc#update-the-bootloader-configuration[Ensure that your Raspberry Pi firmware is up-to-date]. Run the following command to see what firmware you're running:
-+
-[source,console]
-----
-$ sudo rpi-eeprom-update
-----
-+
-If you see December 6, 2023 or a later date, proceed to the next step. If you see a date earlier than December 6, 2023, run the following command to open the Raspberry Pi Configuration CLI:
-+
-[source,console]
-----
-$ sudo raspi-config
-----
-+
-Under `Advanced Options` > `Bootloader Version`, choose `Latest`. Then, exit `raspi-config` with `Finish` or the *Escape* key.
-+
-Run the following command to update your firmware to the latest version:
-+
-[source,console]
-----
 $ sudo rpi-eeprom-update -a
+$ sudo reboot
 ----
 +
-Then, reboot with `sudo reboot`.
+For more information, see xref:../computers/os.adoc#update-software[Update software] and xref:../computers/raspberry-pi.adoc#update-the-bootloader-configuration[Update the bootloader configuration].
++
+TIP: You can also use Raspberry Pi Imager to install an up-to-date bootloader with the default configuration. For more information, see xref:../computers/raspberry-pi.adoc#bootloader_reset[Reset the Raspberry Pi bootloader].
 
 . Disconnect the Raspberry Pi from power before beginning installation.
 
@@ -98,7 +79,7 @@ Follow these steps to install the M.2 HAT+. To install the M.2 HAT+ Compact go t
 . The M.2 HAT+ is compatible with the Raspberry Pi 5 Active Cooler. If you have an Active Cooler, install it before installing the M.2 HAT+.
 +
 --
-image::images/m2-hat-plus-installation-01.png[width="60%"]
+image::images/m2-hat-plus-installation-01.png[alt="Active Cooler fitted to Raspberry Pi 5, with its fan cable plugged into the fan socket",width="60%"]
 --
 
 === Install the mounting hardware
@@ -110,7 +91,7 @@ image::images/m2-hat-plus-installation-01.png[width="60%"]
 . With the ribbon cable fully and evenly inserted into the PCIe port, push the cable holder down from both sides to secure the ribbon cable firmly in place.
 
 --
-image::images/m2-hat-plus-installation-02.png[width="60%"]
+image::images/m2-hat-plus-installation-02.png[alt="Exploded view of four spacers, screws, GPIO stacking header, and PCIe ribbon cable being fitted to Raspberry Pi 5",width="60%"]
 --
 
 === Install the board
@@ -118,7 +99,7 @@ image::images/m2-hat-plus-installation-02.png[width="60%"]
 . Set the M.2 HAT+ on top of the spacers and use the remaining screws to secure it in place.
 +
 --
-image::images/m2-hat-plus-installation-03.png[width="60%"]
+image::images/m2-hat-plus-installation-03.png[alt="M.2 HAT+ lowered onto the spacers and secured with four screws",width="60%"]
 --
 
 . Insert the ribbon cable into the slot on the M.2 HAT+.
@@ -126,7 +107,7 @@ image::images/m2-hat-plus-installation-03.png[width="60%"]
 Lift the ribbon cable holder from both sides, then insert the cable with the copper contact points facing up. With the ribbon cable fully and evenly inserted into the port, push the cable holder down from both sides to secure the ribbon cable firmly in place.
 +
 --
-image::images/m2-hat-plus-installation-04.png[width="60%"]
+image::images/m2-hat-plus-installation-04.png[alt="PCIe ribbon cable being inserted into the connector on the M.2 HAT+",width="60%"]
 --
 
 === Install your M.2 drive
@@ -134,19 +115,19 @@ image::images/m2-hat-plus-installation-04.png[width="60%"]
 . Remove the drive attachment screw by turning the screw counter-clockwise. Insert your M.2 SSD into the M.2 key edge connector, sliding the drive into the slot at a slight upward angle. Don't force the drive into the slot: it slides in gently.
 +
 --
-image::images/m2-hat-plus-installation-05.png[width="60%"]
+image::images/m2-hat-plus-installation-05.png[alt="Drive attachment screw unscrewed and removed, and an M.2 drive sliding into the M.2 HAT+ slot at an angle",width="60%"]
 --
 
 . Push the notch on the drive attachment screw into the slot at the end of your M.2 drive. Push the drive flat against the M.2 HAT+, and insert the SSD attachment screw by turning the screw clockwise until the SSD feels secure. Do not over-tighten the screw.
 +
 --
-image::images/m2-hat-plus-installation-06.png[width="60%"]
+image::images/m2-hat-plus-installation-06.png[alt="Drive attachment screw tightened clockwise, with an inset showing the screw notch holding the drive flat against the HAT",width="60%"]
 --
 
 Congratulations, you have successfully installed the M.2 HAT+.
 
 .Installed M.2 HAT+
-image::images/m2-hat-plus-installation-07.png[width="80%"]
+image::images/m2-hat-plus-installation-07.png[alt="Completed installation: M.2 HAT+ with an M.2 drive fitted, mounted on Raspberry Pi 5",width="80%"]
 
 
 [[compact-installation]]
@@ -159,7 +140,7 @@ Follow these steps to install the M.2 HAT+ Compact. To install the M.2 HAT+ go t
 . Install the spacers using the provided screws.
 +
 --
-image::images/m2-hat-plus-compact-installation-02.png[width="60%"]
+image::images/m2-hat-plus-compact-installation-02.png[alt="Three spacers and screws being fitted to the mounting holes on Raspberry Pi 5",width="60%"]
 --
 
 === Install the board
@@ -167,7 +148,7 @@ image::images/m2-hat-plus-compact-installation-02.png[width="60%"]
 . Set the M.2 HAT+ Compact on top of the spacers and use the remaining screws to secure it in place.
 +
 --
-image::images/m2-hat-plus-compact-installation-03.png[width="60%"]
+image::images/m2-hat-plus-compact-installation-03.png[alt="M.2 HAT+ Compact, with its ribbon cable attached, lowered onto the spacers and secured with three screws",width="60%"]
 --
 
 . Insert the ribbon cable into the PCIe port of your Raspberry Pi.
@@ -175,7 +156,7 @@ image::images/m2-hat-plus-compact-installation-03.png[width="60%"]
 Lift the ribbon cable holder from both sides, then insert the cable with the copper contact points facing inward, towards the USB ports. With the ribbon cable fully and evenly inserted into the PCIe port, push the cable holder down from both sides to secure the ribbon cable firmly in place.
 +
 --
-image::images/m2-hat-plus-compact-installation-04.png[width="60%"]
+image::images/m2-hat-plus-compact-installation-04.png[alt="Ribbon cable from the M.2 HAT+ Compact being inserted into the Raspberry Pi connector for PCIe on Raspberry Pi 5",width="60%"]
 --
 
 === Install your M.2 drive
@@ -183,19 +164,19 @@ image::images/m2-hat-plus-compact-installation-04.png[width="60%"]
 . Remove the drive attachment screw by turning the screw counter-clockwise. Insert your M.2 SSD into the M.2 key edge connector, sliding the drive into the slot at a slight upward angle. Don't force the drive into the slot: it slides in gently.
 +
 --
-image::images/m2-hat-plus-compact-installation-05.png[width="60%"]
+image::images/m2-hat-plus-compact-installation-05.png[alt="Drive attachment screw unscrewed and removed, and an M.2 SSD sliding into the M.2 HAT+ Compact slot at an angle",width="60%"]
 --
 
 . Push the notch on the drive attachment screw into the slot at the end of your M.2 drive. Push the drive flat against the M.2 HAT+ Compact, and insert the SSD attachment screw by turning the screw clockwise until the SSD feels secure. Do not over-tighten the screw.
 +
 --
-image::images/m2-hat-plus-compact-installation-06.png[width="60%"]
+image::images/m2-hat-plus-compact-installation-06.png[alt="Drive attachment screw tightened clockwise, with an inset showing the screw notch holding the M.2 SSD flat against the M.2 HAT+ Compact",width="60%"]
 --
 
 Congratulations, you have successfully installed the M.2 HAT+ Compact.
 
 .Installed M.2 HAT+ Compact
-image::images/m2-hat-plus-compact-installation-07.png[width="80%"]
+image::images/m2-hat-plus-compact-installation-07.png[alt="Completed installation: M.2 HAT+ Compact with an M.2 SSD fitted, mounted on Raspberry Pi 5",width="80%"]
 
 == Start your Raspberry Pi
 

@@ -6,13 +6,14 @@ Compared to xref:../microcontrollers/microcontroller-chips.adoc#rp2040[RP2040], 
 
 RP2350 powers Raspberry Pi *Pico 2*, *Pico 2 W*, *Pico 2 with headers*, *Pico 2 W with headers*, and other RP2350-based boards. For more information, see xref:pico-series.adoc[Raspberry Pi Pico 2] and <<RP2350_boards>>.
 
-image::images/rp2350.jpg[]
+image::images/rp2350.jpg[alt="Two RP2350 microcontroller chips, one showing the top marking and one showing the underside"]
 
 [[RP2350_variants]]
 === RP2350 variants
 
 RP2350 comes in four variants, differing by package size and whether stacked flash memory is included. For more information about how these variants are named, see <<RP2350_naming, RP2350 naming>>.
 
+.RP2350 variants
 [options="header"]
 |===
 |Variant |Package |Package size (mm) |Internal flash memory |GPIO pins |Analogue inputs|PWM channels
@@ -39,7 +40,7 @@ RP2350 comes in four variants, differing by package size and whether stacked fla
     ** *A* indicates a smaller chip package with 60 pins, of which 30 are GPIO pins.
     ** *B* indicates a larger chip package with 80 pins, of which 48 are GPIO pins.
 
-image::images/rp2350_explanation.svg[width=640]
+image::images/rp2350_explanation.svg[alt="RP2350 name breakdown: RP for Raspberry Pi, then number of cores, core type, RAM, and non-volatile storage",width=640]
 
 [[RP2350_features]]
 === RP2350 features

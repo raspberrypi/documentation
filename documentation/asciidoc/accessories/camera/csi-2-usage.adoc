@@ -19,6 +19,7 @@ image::images/bcm2835-unicam-diagram.png[Architecture diagram showing the relati
 
 Mainline Linux contains a range of existing drivers. The Raspberry Pi kernel tree has some additional drivers and Device Tree overlays to configure them:
 
+.CSI-2 drivers in the Raspberry Pi kernel
 |===
 | Device | Type | Notes
 
@@ -154,6 +155,7 @@ This driver is loaded using the `config.txt` dtoverlay `tc358743`.
 
 The chip also supports capturing stereo HDMI audio through I2S. The Auvidea boards break the relevant signals out onto a header, which can be connected to the Raspberry Pi device's 40-pin header. The required wiring is:
 
+.TC358743 I2S audio connections on the Auvidea B101 and the 40-pin header
 [cols=",^,^,^"]
 |===
 | Signal | B101 header | 40-pin header | BCM GPIO

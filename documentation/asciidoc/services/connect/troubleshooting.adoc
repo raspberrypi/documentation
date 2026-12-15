@@ -133,6 +133,7 @@ If deploying a script artefact or an A/B boot update fails, check the following 
 
 TIP: To find more information about an error, open a <<remote-shell,remote shell>> on the device and view the `systemd` journal with `journalctl`. For a script artefact, `journalctl -t rpi-ota-connector` shows the script's output.
 
+.Remote update problems and suggested fixes
 [cols="1,2",options="header"]
 |===
 |Problem |Suggested fix

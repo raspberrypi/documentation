@@ -1,7 +1,7 @@
 == About
 
 .A Raspberry Pi SD Card inserted into a Raspberry Pi 5
-image::images/sd-hero.jpg[width="80%"]
+image::images/sd-hero.jpg[alt="Raspberry Pi SD card inserted in the microSD card slot on the underside of a Raspberry Pi 5",width="80%"]
 
 SD card quality is a critical factor in determining the overall user experience for a Raspberry Pi. Slow bus speeds and lack of command queueing can reduce the performance of even the most powerful Raspberry Pi models.
 
@@ -18,7 +18,7 @@ Raspberry Pi SD cards are available in the following sizes:
 == Specifications
 
 .A 128 GB Raspberry Pi SD Card
-image::images/sd-cards.png[width="80%"]
+image::images/sd-cards.png[alt="128 GB Raspberry Pi SD card, rated microSDXC A2 and V30",width="80%"]
 
 Raspberry Pi SD cards use the SD6.1 SD specification.
 
@@ -28,6 +28,7 @@ Raspberry Pi SD cards have the following Speed Class ratings: C10, U3, V30, A2.
 
 The following table describes the read and write speeds of Raspberry Pi SD cards using 4 kB of random data:
 
+.Random read and write speeds of Raspberry Pi SD cards
 |===
 | Raspberry Pi Model | Interface | Read Speed | Write Speed
 

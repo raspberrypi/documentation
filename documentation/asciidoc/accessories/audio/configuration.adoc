@@ -78,7 +78,7 @@ After you've attached and connected your audio board to your Raspberry Pi device
 . Right-click the audio settings in the top-right corner of your screen.
 . Switch between the on-board audio settings and the HAT audio settings.
 
-image::images/gui.png[]
+image::images/gui.png[alt="Raspberry Pi OS desktop audio menu with RPi DAC+ selected as the audio output"]
 
 You can also disable the on-board audio device, which makes the Raspberry Pi audio board the primary audio device in Raspberry Pi OS.
 

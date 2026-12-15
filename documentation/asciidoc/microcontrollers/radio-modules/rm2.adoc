@@ -4,7 +4,7 @@ This page covers RM2 only.
 == RM2 key features
 
 .Raspberry Pi Radio Module 2 (RM2)
-image::images/RM2.png[width="50%"]
+image::images/RM2.png[alt="Raspberry Pi Radio Module 2 (RM2) with metal shield, PCB antenna, and castellated pins",width="50%"]
 
 RM2 is a compact, self-contained Wi-Fi and Bluetooth radio module, delivering reliable *2.4 GHz Wi-Fi (802.11b/g/n)* and *Bluetooth 5.2* connectivity. Specifically, RM2 offers the following key features:
 
@@ -34,7 +34,7 @@ The mechanical diagram illustrates the approximate shape and dimensions of RM2.
 RM2 is approximately 14.5 x 16.5 mm with an approximate thickness of 2.55 mm. RM2's PCB is made from flame retardant FR4 material and features 21 edge-plated castellated pins for secure soldering to other boards. The module uses of 1.5 mm pitch gold-plated contacts for reliable electrical connectivity.
 
 .Mechanical diagram of Raspberry Pi Radio Module 2 (RM2) from the top and side; dimensions are in millimetres (mm) and are approximate
-image::images/mechanical-rm2.png[width="75%"]
+image::images/mechanical-rm2.png[alt="RM2 dimensions: 14.5 mm wide, 16.5 mm long, and 2.55 mm thick",width="75%"]
 
 [[compliance]]
 == Compliance

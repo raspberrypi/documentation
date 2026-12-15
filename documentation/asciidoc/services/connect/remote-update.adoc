@@ -16,6 +16,7 @@ If your devices belong to a xref:../services/connect-for-organisations.adoc[Conn
 
 Connect supports two types of update artefact:
 
+.Comparison of script artefacts and A/B boot updates
 [cols="1,2,2",options="header"]
 |===
 | | Script artefact | A/B boot update

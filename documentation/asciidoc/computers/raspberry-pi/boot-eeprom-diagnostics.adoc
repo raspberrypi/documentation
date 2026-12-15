@@ -12,6 +12,7 @@ The top line describes the model of Raspberry Pi and its memory capacity. The QR
 
 The diagnostic information is as follows:
 
+.Bootloader diagnostics page information
 [cols="1m,4"]
 |===
 | Line | Information

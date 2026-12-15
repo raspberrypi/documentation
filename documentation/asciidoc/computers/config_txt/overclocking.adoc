@@ -10,6 +10,7 @@ WARNING: Setting any overclocking parameters to values other than those used by 
 
 === Overclocking
 
+.Overclocking options
 [cols="1m,3"]
 |===
 | Option | Description
@@ -108,6 +109,7 @@ WARNING: Setting any overclocking parameters to values other than those used by 
 
 This table gives the default values for the options on various Raspberry Pi models, all frequencies are stated in MHz.
 
+.Default overclocking values by Raspberry Pi model
 [cols="m,^,^,^,^,^,^,^,^,^,^"]
 |===
 | Option | Pi Zero W | Pi 1 | Pi 2 | Pi 3 | Pi 3A+/Pi 3B+ | CM4 & Pi 4B <= R1.3 | Pi 4B R1.4 | Pi 400 | Pi Zero 2 W | Pi 5/500/500+
@@ -283,6 +285,7 @@ This table gives the default values for the options on various Raspberry Pi mode
 
 This table gives defaults for options which are the same across all models.
 
+.Default overclocking values common to all models
 [cols="m,^"]
 |===
 | Option | Default
@@ -319,6 +322,7 @@ The firmware uses Adaptive Voltage Scaling (AVS) to determine the optimum CPU/GP
 
 The minimum core frequency when the system is idle must be fast enough to support the highest pixel clock (ignoring blanking) of the display(s). Consequently, `core_freq` will be boosted above 500 MHz if the display mode is 4Kp60.
 
+.Maximum `core_freq` by display option on Raspberry Pi 4, Raspberry Pi 400, and Compute Module 4
 |===
 | Display option | Max `core_freq`
 

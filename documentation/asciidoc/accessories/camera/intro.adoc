@@ -4,6 +4,7 @@
 
 The official Raspberry Pi Camera Modules are:
 
+.Official Raspberry Pi Camera Modules
 [cols="4,2,2,3,3,6",options="header",width=99%]
 |===
 | Camera | Resolution | NoIR version | Field of view (FoV) | Lens mount | Notes

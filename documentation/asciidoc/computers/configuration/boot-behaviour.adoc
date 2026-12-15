@@ -171,6 +171,7 @@ This reads a specific file in `/proc` that reflects the live kernel state. This 
 ==== Define core parameters
 The following standard entries define how your Raspberry Pi identifies its hardware and loads the operating system.
 
+.Standard kernel command line entries
 [cols="1,2,2", options="header"]
 |===
 |Standard entry |Description |Notes
@@ -197,6 +198,7 @@ The following standard entries define how your Raspberry Pi identifies its hardw
 ==== Additional kernel command line entries
 This section contains some of the other entries you can use in the kernel command line. This list is not exhaustive.
 
+.Additional kernel command line entries
 [cols="1,2", options="header"]
 |===
 |Entry |Description

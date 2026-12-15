@@ -39,11 +39,11 @@ If appropriate then the following are also used:
 
 === DAC PRO, DAC{plus}, DigiAMP{plus}, Codec Zero
 
-image::images/all_audio_boards_gpio_pinouts.png[width="80%"]
+image::images/all_audio_boards_gpio_pinouts.png[alt="GPIO header pinout showing the pins audio boards use for I2S, EEPROM, I2C, mute, rotary encoder, and IR receiver",width="80%"]
 
 The DAC PRO, DAC{plus} and DigiAMP{plus} re-expose the Raspberry Pi signals, allowing additional sensors and peripherals to be added easily. Some signals are for exclusive use (I2S and EEPROM) by some of our boards; others, such as I2C, can be shared across multiple boards.
 
-image::images/pin_out_new.png[width="80%"]
+image::images/pin_out_new.png[alt="Pinout of the 40-pin header re-exposed on the audio boards, showing power, ground, and GPIO signals",width="80%"]
 
 === Saving AlsaMixer settings
 

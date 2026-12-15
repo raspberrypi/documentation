@@ -2,7 +2,7 @@
 - if sect0
   *{tag: %(h#{level + 1}), id: id, class: ('sect0' if sect0)}
     - if id && (document.attr? :sectanchors)
-      a.anchor href="##{id}"
+      a.anchor href="##{id}" aria-label=section_anchor_label
       =section_title
     - elsif id && (document.attr? :sectlinks)
       a.link href="##{id}" =section_title
@@ -13,7 +13,7 @@
   div class=[%(sect#{level}), role]
     *{tag: %(h#{level + 1}), id: id, class: ('sect0' if sect0)}
       - if id && (document.attr? :sectanchors)
-        a.anchor href="##{id}"
+        a.anchor href="##{id}" aria-label=section_anchor_label
         =section_title
       - elsif id && (document.attr? :sectlinks)
         a.link href="##{id}" =section_title

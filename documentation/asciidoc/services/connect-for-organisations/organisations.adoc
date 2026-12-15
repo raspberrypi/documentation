@@ -171,6 +171,7 @@ To search by device name or serial number, enter any text in the search bar. The
 
 To filter by an attribute, enter a qualifier, a colon, and a value:
 
+.Search qualifiers for filtering devices
 [cols="1,3",options="header"]
 |===
 | Qualifier | Filters by

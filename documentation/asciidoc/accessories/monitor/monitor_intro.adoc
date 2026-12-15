@@ -19,6 +19,7 @@ The back of the Monitor includes the following controls:
 
 The on-screen display (OSD) can show the following messages:
 
+.On-screen display messages
 [cols="1a,6"]
 |===
 | Message | Description

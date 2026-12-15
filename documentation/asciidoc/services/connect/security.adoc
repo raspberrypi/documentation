@@ -37,6 +37,7 @@ A session can only be started by a user who is signed in with a Raspberry Pi ID 
 
 Connect retains only the metadata needed to operate the service.
 
+.Raspberry Pi Connect data retention periods
 [cols="2,3",options="header"]
 |===
 |Data |Retention
@@ -81,6 +82,7 @@ To report a vulnerability, see https://www.raspberrypi.com/security/#reporting-a
 
 Raspberry Pi Ltd uses the following third parties to process personal data to provide Connect. None of them can access the contents of screen-sharing or remote shell sessions, which are <<end-to-end-encryption,end-to-end encrypted>> between your Raspberry Pi device and your browser.
 
+.Raspberry Pi Connect sub-processors
 [cols="2,3,3,2",options="header"]
 |===
 |Sub-processor |Purpose |Personal data |Location

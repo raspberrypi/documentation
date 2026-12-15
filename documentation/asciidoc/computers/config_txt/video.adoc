@@ -24,6 +24,7 @@ Raspberry Pi 5 and later, Raspberry Pi Compute Module 5 and later, and Raspberry
 
 Composite video output can be found on each model of Raspberry Pi computer:
 
+.Composite video output by model
 |===
 | model | composite output
 
@@ -49,6 +50,7 @@ NOTE: Composite video output is not available on Keyboard models.
 
 Set to `1` to enable composite video output and `0` to disable. On Flagship models since Raspberry Pi 4, Compute Modules since CM4, and Zero models, composite output is only available if you set this to `1`, which also disables HDMI output. Composite output is not available on Keyboard models.
 
+.Default `enable_tvout` value by model
 [%header,cols="1,1"]
 
 |===

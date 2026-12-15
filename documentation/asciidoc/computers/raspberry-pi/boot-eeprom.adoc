@@ -296,6 +296,7 @@ For more information, see xref:raspberry-pi.adoc#eeprom-boot-flow[EEPROM bootflo
 
 ==== Bootloader update files
 
+.Bootloader update files
 [cols="1,1"]
 |===
 | Filename | Purpose

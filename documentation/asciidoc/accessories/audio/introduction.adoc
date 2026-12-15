@@ -6,6 +6,7 @@ Each board has a specific purpose and set of features. The highest audio quality
 
 === Features at a glance
 
+.Audio board features
 [cols="2,1,1,1,1,1,1,1,1,1"]
 |===
 | | *Line out* | *Balanced out* | *Stereo speakers* | *Mono speaker* | *Headphones* | *Aux in* | *Aux out* | *Ext mic* | *Built-in mic*

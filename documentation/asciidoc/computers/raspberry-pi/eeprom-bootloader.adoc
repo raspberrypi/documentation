@@ -86,6 +86,7 @@ The `BOOT_ORDER` setting allows flexible configuration for the priority of diffe
 
 The `BOOT_ORDER` property defines the sequence for the different boot modes. It is read right to left, and up to eight digits can be defined.
 
+.`BOOT_ORDER` boot mode values
 [cols="1m,1m,2"]
 |===
 | Value | Mode | Description
@@ -136,6 +137,7 @@ If used, always set it as the last option in the `BOOT_ORDER` because this boot 
 
 ===== `BOOT_ORDER` examples
 
+.`BOOT_ORDER` examples
 [cols="1m,2"]
 |===
 | BOOT_ORDER | Description
@@ -226,6 +228,7 @@ The `SD_QUIRKS` property provides a set of options to support device bringup and
 
 The flags are implemented as a bit-field. Undefined bits are reserved for future use and should be set to zero.
 
+.`SD_QUIRKS` flags
 [cols="1m,3"]
 |===
 | Value | Behaviour
@@ -289,6 +292,7 @@ In order to support unique TFTP boot directories for each Raspberry Pi, the boot
 
 On earlier models the serial number is used as the prefix, however on Raspberry Pi 4 and 5 the MAC address is no longer generated from the serial number, making it difficult to automatically create tftpboot directories on the server by inspecting DHCPDISCOVER packets. To support this, you can customise the TFTP_PREFIX to either be the MAC address, a fixed value or the serial number (default).
 
+.`TFTP_PREFIX` values
 |===
 | Value | Description
 
@@ -699,6 +703,7 @@ Default: `0`
 
 This property is a bit-field which controls the verbosity of USB debug messages for mass storage boot-mode. Enabling all of these messages generates a huge amount of log data which will slow down booting and might even cause boot to fail. For verbose logs it's best to use `NETCONSOLE`.
 
+.`XHCI_DEBUG` log flags
 [cols="1m,3"]
 |===
 | Value | Log
@@ -743,6 +748,7 @@ This setting can significantly affect SDRAM performance.
 
 When unset, the bootloader will choose the preferred option. This is currently 3 on Raspberry Pi 4 family and 1 on Raspberry Pi 5 family.
 
+.`SDRAM_BANKLOW` address bit mappings
 [cols="1m,3"]
 |===
 | BANKLOW | Address Bit Mapping

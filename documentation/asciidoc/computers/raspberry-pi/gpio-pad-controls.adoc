@@ -93,6 +93,7 @@ NOTE: The registers in this section apply to BCM2835, BCM2836, BCM2837, RP3A0, a
 * `0x7e100030` PADS (GPIO 28-45)
 * `0x7e100034` PADS (GPIO 46-53)
 
+.GPIO pad control register fields
 |===
 | Bits | Field name | Description | Type | Reset
 

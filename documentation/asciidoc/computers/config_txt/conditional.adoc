@@ -13,6 +13,7 @@ The `[all]` filter is the most basic filter. It resets all previously set filter
 
 The conditional model filters apply according to the following table.
 
+.Model filters and the models they apply to
 |===
 | Filter | Applicable models
 

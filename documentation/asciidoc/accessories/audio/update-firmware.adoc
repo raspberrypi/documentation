@@ -8,7 +8,7 @@ IMPORTANT: Before proceeding, update the version of Raspberry Pi OS running on y
 
 During the programming process you will need to connect the two pads shown in the red box with a wire to pull down the EEPROM write-protect link.
 
-image::images/write_protect_tabs.jpg[width="80%"]
+image::images/write_protect_tabs.jpg[alt="DAC Pro, DAC+, DigiAMP+, and Codec Zero boards with the EEPROM write-protect pads outlined in red",width="80%"]
 
 NOTE: In some cases, the two pads might already have a 0 Ω resistor fitted to bridge the write-protect link, as illustrated in the picture of the Codec Zero board.
 
@@ -27,21 +27,21 @@ $ sudo rpi-audio-flash
 
 After starting, you will see a warning screen.
 
-image::images/firmware-update/warning.png[]
+image::images/firmware-update/warning.png[alt="Warning screen in rpi-audio-flash asking whether to continue, with Yes and No options"]
 
 Select *Yes* to proceed. You see a menu where you can select your hardware.
 
-image::images/firmware-update/select.png[]
+image::images/firmware-update/select.png[alt="Hardware menu in rpi-audio-flash listing Codec Zero, DAC+, DAC Pro, and DigiAMP+"]
 
 NOTE: If no HAT is present, or if the connected HAT is not a Raspberry Pi Audio board, you will be presented with an error screen. If the firmware has already been updated on the board, a message will be displayed informing you that you do not have to continue.
 
 After selecting the hardware, a screen will display while the new firmware is flashed to the HAT.
 
-image::images/firmware-update/flashing.png[]
+image::images/firmware-update/flashing.png[alt="Progress screen in rpi-audio-flash showing the EEPROM being flashed"]
 
 Afterwards a screen will display telling you that the new firmware has installed.
 
-image::images/firmware-update/flashed.png[]
+image::images/firmware-update/flashed.png[alt="Confirmation in rpi-audio-flash that the DAC Pro HAT was programmed successfully"]
 
 NOTE: If the firmware fails to install correctly, you will see an error screen. Try removing and reseating the HAT, then flash the firmware again.
 
