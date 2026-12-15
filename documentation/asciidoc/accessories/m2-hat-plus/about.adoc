@@ -54,37 +54,18 @@ To use the M.2 HAT+ or M.2 HAT+ Compact, you also need:
 [[m2-hat-plus-installation]]
 == Prepare your Raspberry Pi
 
-. Ensure that your Raspberry Pi runs the latest software. Run the following command to update:
+. Ensure that your Raspberry Pi software and firmware are up to date. Run the following commands to update Raspberry Pi OS and the bootloader, then reboot:
 +
 [source,console]
 ----
 $ sudo apt update && sudo apt full-upgrade
-----
-
-. xref:../computers/raspberry-pi.adoc#update-the-bootloader-configuration[Ensure that your Raspberry Pi firmware is up-to-date]. Run the following command to see what firmware you're running:
-+
-[source,console]
-----
-$ sudo rpi-eeprom-update
-----
-+
-If you see December 6, 2023 or a later date, proceed to the next step. If you see a date earlier than December 6, 2023, run the following command to open the Raspberry Pi Configuration CLI:
-+
-[source,console]
-----
-$ sudo raspi-config
-----
-+
-Under `Advanced Options` > `Bootloader Version`, choose `Latest`. Then, exit `raspi-config` with `Finish` or the *Escape* key.
-+
-Run the following command to update your firmware to the latest version:
-+
-[source,console]
-----
 $ sudo rpi-eeprom-update -a
+$ sudo reboot
 ----
 +
-Then, reboot with `sudo reboot`.
+For more information, see xref:../computers/os.adoc#update-software[Update software] and xref:../computers/raspberry-pi.adoc#update-the-bootloader-configuration[Update the bootloader configuration].
++
+TIP: You can also use Raspberry Pi Imager to install an up-to-date bootloader with the default configuration. For more information, see xref:../computers/raspberry-pi.adoc#bootloader_reset[Reset the Raspberry Pi bootloader].
 
 . Disconnect the Raspberry Pi from power before beginning installation.
 
