@@ -256,7 +256,7 @@ Delivers a second, lower-resolution image stream from the camera, scaled down to
 
 Each accepts a single number defining the dimensions, in pixels, of the lower-resolution stream.
 
-Available for preview and video modes. Not available for still captures. If you specify a aspect ratio different from the normal resolution stream, generates non-square pixels.
+Available for preview and video modes. Not available for still captures. If you specify an aspect ratio different from the normal resolution stream, generates non-square pixels.
 
 For `rpicam-vid`, disables extra colour-denoise processing.
 

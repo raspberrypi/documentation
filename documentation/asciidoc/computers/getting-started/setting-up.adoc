@@ -262,7 +262,7 @@ Similarly, if your Raspberry Pi device doesn't have built-in Wi-Fi, you can stil
 
 |Raspberry Pi 3B+ and newer
 |Yes. Dual-band Wi-Fi (2.4/5 GHz)
-|Yes. 300 Mb/s for Rasberry Pi 3B+, and Gigabit Ethernet for Raspberry Pi 4B and newer
+|Yes. 300 Mb/s for Raspberry Pi 3B+, and Gigabit Ethernet for Raspberry Pi 4B and newer
 
 |Raspberry Pi 3B
 |Yes, 2.4 GHz only
