@@ -38,7 +38,7 @@ Before continuing with the update, check that you have enough free disk space. I
 
 [[rpi-update]]
 === Update pre-release firmware
-`rpi-update` is a command-line tool used to install experimental or pre-release firmware on a Raspberry Pi. On the Rasberry Pi 4 and 5, it also updates the EEPROM bootloader.
+`rpi-update` is a command-line tool used to install experimental or pre-release firmware on a Raspberry Pi. On the Raspberry Pi 4 and 5, it also updates the EEPROM bootloader.
 
 `rpi-update` downloads the latest pre-release version of the Linux kernel, its matching modules, device tree files, and the latest version of the VideoCore firmware. It then installs these files into an existing Raspberry Pi OS install.
 

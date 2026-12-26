@@ -122,7 +122,7 @@ To view the configuration used by the current running bootloader, run the follow
 $ rpi-eeprom-config
 ----
 
-==== Read the configuration from an bootloader image
+==== Read the configuration from a bootloader image
 
 To read the configuration from a bootloader image:
 
@@ -279,7 +279,7 @@ Since the release status string is just a subdirectory name, it's possible to cr
 
 NOTE: You can change which release stream is to be used during an update by editing the `/etc/default/rpi-eeprom-update` file and changing the `FIRMWARE_RELEASE_STATUS` entry to the appropriate stream.
 
-==== Updating the bootloader configuration in an bootloader image file
+==== Updating the bootloader configuration in a bootloader image file
 
 The following command replaces the bootloader configuration in `pieeprom.bin` with `boot.conf` and writes the new image to `new.bin`:
 

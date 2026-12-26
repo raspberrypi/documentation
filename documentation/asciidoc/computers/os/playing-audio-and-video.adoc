@@ -74,7 +74,7 @@ $ cvlc --play-and-exit computer-startup-music.mp3
 
 === Specify an audio output device
 
-To force audio output to a particular device, pass the `alsa` value to the the `-A` option to use https://www.alsa-project.org/wiki/Main_Page[ALSA] audio output, and the `--alsa-audio-device` option to specify an audio output device:
+To force audio output to a particular device, pass the `alsa` value to the `-A` option to use https://www.alsa-project.org/wiki/Main_Page[ALSA] audio output, and the `--alsa-audio-device` option to specify an audio output device:
 
 [source,console]
 ----

@@ -49,7 +49,7 @@ Network boot can be enabled on the Raspberry Pi 4 using the `raspi-config` tool.
 $ sudo raspi-config
 ----
 
-Within `raspi-config`, choose `Advanced Options`, then `Boot Order`, then `Network Boot`. You must then reboot the device for the change to the boot order to be programmed into the bootloader EEPROM. Atfer the Raspberry Pi reboots, check that the boot order is now `0xf21`:
+Within `raspi-config`, choose `Advanced Options`, then `Boot Order`, then `Network Boot`. You must then reboot the device for the change to the boot order to be programmed into the bootloader EEPROM. After the Raspberry Pi reboots, check that the boot order is now `0xf21`:
 
 [source,console]
 ----

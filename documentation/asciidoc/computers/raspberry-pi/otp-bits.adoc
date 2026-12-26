@@ -1,6 +1,6 @@
 == OTP register and bit definitions
 
-All SoCs used by the Raspberry Pi range have a inbuilt one-time programmable (OTP) memory block. A few locations have factory-programmed data.
+All SoCs used by the Raspberry Pi range have an inbuilt one-time programmable (OTP) memory block. A few locations have factory-programmed data.
 
 OTP memory size:
 
